@@ -23,7 +23,7 @@ guid: "e82d40ae-3be7-4178-ae24-b5596531e804"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "03.Technologies"
+title: "03. Technologies"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,9 +135,11 @@ fm_reserved2: ""
 
 # 03. Technologies
 
-Použité technológie, platformy, nástroje a ich verzie.
+**Technológie – vývoj a dizajn**
 
-- Tech 1
-- Tech 2
+- Arduino Mega 2560 + C/C++
+- Autodesk Inventor + 3D tlač
+- Servá, IR snímače, LCD displej
+- Drevo, sololit, plexisklo
 
 [↩️ Späť](../index.md)

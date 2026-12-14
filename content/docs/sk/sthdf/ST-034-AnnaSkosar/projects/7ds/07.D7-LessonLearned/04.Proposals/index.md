@@ -23,7 +23,7 @@ guid: "8f92d746-e71b-4bcd-81de-19e8409ef272"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "04.Proposals"
+title: "Proposals"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,7 +135,11 @@ fm_reserved2: ""
 
 # Proposals
 
-Sekcia **Proposals** – vyplňte obsah podľa potreby.
+| Návrh | Prečo |
+|---|---|
+| Časový limit pri výdaji | vyrieši prázdnu pozíciu (T5, R1) |
+| Zámok na zadnej stene, zabrúsené hrany | bezpečnosť (T7) |
+| Ceny nastaviteľné dieťaťom | želanie detí z pilotného testu |
+| Farebný predajný denník s nálepkami | pre mladšie deti, ktoré si pletú mince |
 
----
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

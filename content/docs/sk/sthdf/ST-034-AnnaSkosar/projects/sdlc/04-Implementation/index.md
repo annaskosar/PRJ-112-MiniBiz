@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,9 +133,46 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: ST-034-AnnaSkosar -->
 
-# # 04 Implementation
+# 04 Implementation
 
-Realizácia návrhu – kód, konfigurácia, pipeline.
+Stavba automatu **MiniBiz** – postup a fotodokumentácia. Podrobný opis krokov je v [7Ds → D5 Implementation](../../7ds/05.D5-Implementation/index.md).
 
----
+## 1. Kostra
+
+| | |
+|---|---|
+| ![Kostra z drevených hranolov](./img/kostra.jpg) | ![Vnútorná stavba – zásobníky a priestor pre mincovník](./img/vnutorna-stavba.jpg) |
+| *Kostra z drevených hranolov* | *Vnútorná stavba – zásobníky a priestor pre mincovník* |
+
+## 2. Zásobníky
+
+![Výdajná pružina](./img/vydajna-pruzina.jpg)
+
+*Výdajná pružina*
+
+## 3. Mincovník
+
+| | |
+|---|---|
+| ![3D model mincovníka](./img/mincovnik-3d-model.jpg) | ![Osadený mincovník so servami](./img/mincovnik-osadeny.jpg) |
+| *3D model mincovníka* | *Osadený mincovník so servami* |
+
+| | |
+|---|---|
+| ![Triediace otvory a IR snímače](./img/mincovnik-snimace.jpg) | ![Šikmá plošina na výdaj mincí](./img/plosina-mince.jpg) |
+| *Triediace otvory a IR snímače* | *Šikmá plošina na výdaj mincí* |
+
+## 4. Elektronika
+
+| | |
+|---|---|
+| ![Zadná časť – Arduino, servá a kabeláž](./img/zadna-cast.jpg) | ![Zapojenie mincovníka v skrinke](./img/mincovnik-zapojenie.jpg) |
+| *Zadná časť – Arduino, servá a kabeláž* | *Zapojenie mincovníka v skrinke* |
+
+## 5. Napájanie
+
+![Menič, svorky a DC konektory](./img/napajanie.jpg)
+
+*Menič, svorky a DC konektory*
+
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

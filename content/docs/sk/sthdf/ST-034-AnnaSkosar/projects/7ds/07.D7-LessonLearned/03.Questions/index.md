@@ -23,7 +23,7 @@ guid: "b6def30d-5064-4bb7-966b-03608fa049bc"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "03.Questions"
+title: "Questions"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,7 +135,10 @@ fm_reserved2: ""
 
 # Questions
 
-Sekcia **Questions** – vyplňte obsah podľa potreby.
+1. Koľko sú rodičia ochotní zaplatiť za MiniBiz?
+2. Majú školy rozpočet na takéto pomôcky?
+3. Aký tovar predávať – sladkosti alebo zdravšie alternatívy?
+4. Kto bude automat dopĺňať v škole?
+5. Platia pre predaj potravín v škole nejaké pravidlá?
 
----
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

@@ -23,7 +23,7 @@ guid: "e05bf372-fb41-4e49-ba6c-e02a80683007"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "user guide"
+title: "User Guide"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,9 +133,25 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: ST-034-AnnaSkosar -->
 
-# 📚 User Guide
+# User Guide
 
-Návod pre používateľa (inštalácia, používanie, FAQ).
+![Hotový automat MiniBiz](../04-Implementation/img/automat-minibiz.jpg)
 
----
+*Hotový automat MiniBiz*
+
+## Režim Nakupujúci
+
+1. Stlač tlačidlo tovaru 1–4 – na displeji uvidíš cenu.
+2. Vhoď mince (0,50 €, 1 €, 2 €).
+3. Vyber si tovar a výdavok.
+
+## Režim Malý podnikateľ (s dospelým)
+
+1. Nakúp tovar a zapíš nákupnú cenu do predajného denníka.
+2. Rozhodni, čo dáš na pozície 1–2 (1 €) a čo na 3–4 (0,50 €).
+3. Doplň automat a mince na výdavok.
+4. Po predaji vyber tržbu, zapíš ju do denníka a spočítaj zisk.
+
+**Bezpečnosť:** elektroniku a napájanie otvára len dospelý.
+
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

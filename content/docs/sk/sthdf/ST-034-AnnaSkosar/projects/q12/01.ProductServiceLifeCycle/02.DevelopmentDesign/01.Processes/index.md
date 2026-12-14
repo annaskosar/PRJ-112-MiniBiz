@@ -23,7 +23,7 @@ guid: "9f72132b-2d7e-485b-b8a0-fa3f312efe1a"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "01.Processes"
+title: "01. Processes"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,9 +135,13 @@ fm_reserved2: ""
 
 # 01. Processes
 
-Zoznam procesov / postupov súvisiacich s touto oblasťou.
+**Procesy – vývoj a dizajn**
 
-- Proces A
-- Proces B
+- Návrh a modely
+- Stavba kostry
+- 3D tlač mincovníka
+- Zapojenie elektroniky
+- Testovanie
+- Pilotný test s deťmi
 
 [↩️ Späť](../index.md)

@@ -23,7 +23,7 @@ guid: "857dc233-338c-4645-b789-3a9573127d46"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "07.D7 LessonLearned"
+title: "D7 – Lessons Learned"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,7 +135,16 @@ fm_reserved2: ""
 
 # D7 – Lessons Learned
 
-Získané poznatky a odporúčania.
+Čo sme sa naučili pri premene automatu na vzdelávací produkt **MiniBiz**.
 
----
+| Stránka | Obsah |
+|---|---|
+| [Best Practice](./01.BestPractice/index.md) | čo sa osvedčilo |
+| [Bad Practice](./02.BadPractice/index.md) | čo by sme spravili inak |
+| [Questions](./03.Questions/index.md) | otvorené otázky |
+| [Proposals](./04.Proposals/index.md) | návrhy na zlepšenie produktu |
+| [Next Steps](./05.NextSteps/index.md) | najbližšie kroky |
+| [How To](./06.HowTo/index.md) | ako doplniť automat a viesť denník |
+| [Troubleshooting](./07.TroubleShooting/index.md) | riešenie problémov |
+
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

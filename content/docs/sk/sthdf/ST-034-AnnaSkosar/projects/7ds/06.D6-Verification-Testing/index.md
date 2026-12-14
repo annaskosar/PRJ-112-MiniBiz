@@ -23,7 +23,7 @@ guid: "25486506-4e72-4cc0-ac65-6141a329158f"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "06.D6 Verification Testing"
+title: "D6 – Verification & Testing"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,7 +135,48 @@ fm_reserved2: ""
 
 # D6 – Verification & Testing
 
-Overenie kvality a testovanie.
+## 1. Testy automatu
 
----
+| # | Test | Očakávaný výsledok | Požiadavka | Výsledok |
+|---|---|---|---|---|
+| T1 | Nákup za presnú sumu (1 €, pozícia 1) | vydá tovar, žiadny výdavok | P1 | ✅ funguje |
+| T2 | Nákup s výdavkom (2 €, pozícia 3) | vydá tovar a 1,50 € | P1 | ✅ funguje – vydá výdavok, potom tovar |
+| T3 | Minca vhodená pred výberom tovaru | automat mincu vráti | P1 | ✅ funguje |
+| T4 | Málo mincí na výdavok | vydá tovar a ponúkne ďalší nákup za zvyšný kredit | P1 | ✅ funguje – hláška na displeji |
+| T5 | Prázdna pozícia | automat sa nezasekne | P3 | ⚠️ neošetrené – pružina sa točí, kým snímač nezachytí tovar (riziko R1) |
+| T6 | 20 nákupov za sebou | aspoň 18 bez zaseknutia | P1 | 🔮 18 z 20 (1× nezapočítaná minca, 1× zaseknutý tovar) |
+| T7 | Kontrola bezpečnosti – hrany, káble, prístup k elektronike | nič nie je v dosahu dieťaťa | P5 | 🔮 elektronika mimo dosahu; treba zabrúsiť hrany a zaistiť zadnú stenu zámkom |
+
+## 2. Problémy nájdené pri skúšaní a ich riešenie
+
+| Problém | Riešenie |
+|---|---|
+| Mince sa zasekávali na šikmej plošine | nalepený plastový pásik – lepšie kĺzanie |
+| Mince sa triedili nesprávne | otvory elipsovitého tvaru |
+| Mince padali príliš rýchlo, snímače ich nezachytili | plastové pásiky spomaľujú pád |
+| Tovar príliš vzadu v pružine | pružina sa točí, kým snímač nezaznamená vypadnutý tovar |
+| Slabé osvetlenie tovaru | LED pásik |
+
+**Záver:** automat prijíma a vydáva mince 0,50 €, 1 € a 2 € a vydáva tovar zo všetkých 4 pozícií.
+
+## 3. Pilotný test s deťmi
+
+| | 🔮 Predpoklad |
+|---|---|
+| **Kto** | 3 deti (6, 8 a 11 rokov) s rodičmi |
+| **Nakupujúci** | všetky deti nakúpia samy; najmladšie si pletie hodnotu mincí |
+| **Malý podnikateľ** | staršie deti vypočítajú zisk samy, najmladšie s pomocou rodiča |
+| **Spätná väzba** | deti baví najmä vyberanie tržby; chceli by si nastaviť vlastné ceny – potvrdzuje roadmapu v D1 |
+
+## 4. Vyhodnotenie podľa ukazovateľov (Measures v D1)
+
+| Ukazovateľ | Cieľ | 🔮 Predpoklad | Splnené |
+|---|---|---|---|
+| Úspešné nákupy | aspoň 90 % | 90 % | ✅ |
+| Dieťa vypočíta zisk samo | áno | 2 z 3 detí | ⚠️ čiastočne |
+| Spokojnosť dieťaťa | aspoň 4 z 5 | 4,3 | ✅ |
+| Záujem rodičov a škôl | 3 z 5 rodičov, 1 škola | 3 z 5 rodičov, škola zatiaľ neoslovená | ⚠️ čiastočne |
+
+*🔮 = predpokladaný výsledok, overíme pilotným testom.*
+
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

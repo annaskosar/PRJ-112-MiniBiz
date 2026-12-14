@@ -23,7 +23,7 @@ guid: "c8c19be7-ae78-4277-a5d9-cf14b309f260"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "01.ProductServiceLifeCycle"
+title: "01. Product/Service Life Cycle"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,14 +135,22 @@ fm_reserved2: ""
 
 # 01. Product/Service Life Cycle
 
-Krátky opis účelu kapitoly (1–3 vety).
+Životný cyklus produktu **MiniBiz** – od marketingu cez vývoj a predaj až po údržbu. Pre každú oblasť uvádzame procesy, systémy a technológie.
 
+| | **Procesy** | **Systémy** | **Technológie** |
+|---|---|---|---|
+| **Marketing** | prieskum záujmu rodičov a škôl · ukážky v škole a centre · videá detí, ktoré podnikajú · spolupráca s učiteľmi | web MiniBiz · sociálne siete a rodičovské skupiny · e-mailové ponuky školám | Google Forms · Canva · video z mobilu |
+| **Vývoj a dizajn** | návrh a modely · stavba kostry · 3D tlač mincovníka · zapojenie elektroniky · testovanie · pilotný test | GitHub repozitár · model v Enterprise Architect · KNIFE dokumentácia | Arduino Mega 2560 + C/C++ · Autodesk Inventor + 3D tlač · servá, IR snímače, LCD · drevo, sololit, plexisklo |
+| **Predaj** | B2C – darček pre rodiny · B2B – cenová ponuka pre školy a centrá · odovzdanie s návodom a denníkom | objednávkový formulár · evidencia objednávok · fakturácia | online platba / prevod · tabuľka objednávok (Google Sheets) |
+| **Údržba** | dopĺňanie tovaru a mincí · servis (servo, snímače) · dotlač denníkov · zber spätnej väzby | návod a riešenie problémov (D7) · servisné požiadavky e-mailom · denníky na stiahnutie | náhradné servá a snímače · 3D tlač náhradných dielov · nahratie programu cez USB |
 
 ## Vrstvy
+
 - [01. Marketing](./01.Marketing/index.md)
 - [02. Development & Design](./02.DevelopmentDesign/index.md)
 - [03. Sales](./03.Sales/index.md)
 - [04. Maintenance](./04.Maintenance/index.md)
 
 ## Navigácia
+
 - [↩️ Späť](../index.md)

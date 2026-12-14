@@ -23,7 +23,7 @@ guid: "b473b77b-21ad-4f49-b7c5-99b421b049a9"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "05.NextSteps"
+title: "Next Steps"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,7 +135,9 @@ fm_reserved2: ""
 
 # Next Steps
 
-Sekcia **Next Steps** – vyplňte obsah podľa potreby.
+1. Rozšíriť pilotný test na viac detí a prvú školu.
+2. Pripraviť cenovú ponuku pre rodiny a školy.
+3. Osloviť prvých zákazníkov – rodičov a školy.
+4. Vylepšiť automat podľa návrhov v [Proposals](../04.Proposals/index.md).
 
----
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

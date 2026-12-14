@@ -23,7 +23,7 @@ guid: "2097ba8f-06a9-457c-99bd-cf2bc20ad8a2"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "07.TroubleShooting"
+title: "Troubleshooting"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,7 +135,11 @@ fm_reserved2: ""
 
 # Troubleshooting
 
-Sekcia **Troubleshooting** – vyplňte obsah podľa potreby.
+| Problém | Čo robiť |
+|---|---|
+| Automat nevydal tovar | skontrolovať, či pozícia nie je prázdna, a doplniť ju |
+| Minca sa nezapočítala | vhodiť mincu pomalšie, jednu po druhej |
+| Automat nevydal celý výdavok | doplniť mince; vybrať si ďalší tovar za zvyšný kredit |
+| Displej nič neukazuje | skontrolovať adaptér a vypínač |
 
----
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

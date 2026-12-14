@@ -23,7 +23,7 @@ guid: "a74ff59a-4f7c-4c7e-a323-2934740d0fa5"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "02.BadPractice"
+title: "Bad Practice"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,7 +135,9 @@ fm_reserved2: ""
 
 # Bad Practice
 
-Sekcia **Bad Practice** – vyplňte obsah podľa potreby.
+1. Mincovník sme nevyskúšali na papierovom modeli pred 3D tlačou – bolo potrebných viac úprav.
+2. Prázdna pozícia nie je ošetrená – automat sa môže zaseknúť.
+3. Pilotný test s deťmi sme mali naplánovať skôr, nie až na koniec.
+4. Rodičov a školy sme mali osloviť hneď na začiatku, ešte pred stavbou.
 
----
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

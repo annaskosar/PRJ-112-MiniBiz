@@ -23,7 +23,7 @@ guid: "b1644459-2d1e-4f5e-9ed0-b59dbf915aff"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "01.Marketing"
+title: "01. Marketing"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,14 +135,14 @@ fm_reserved2: ""
 
 # 01. Marketing
 
-Krátky opis účelu kapitoly (1–3 vety).
-
+Ako MiniBiz predstavíme rodičom, školám a voľnočasovým centrám.
 
 ## Vrstvy
+
 - [01. Processes](./01.Processes/index.md)
 - [02. Systems](./02.Systems/index.md)
 - [03. Technologies](./03.Technologies/index.md)
 
-
 ## Navigácia
+
 - [↩️ Späť](../index.md)
