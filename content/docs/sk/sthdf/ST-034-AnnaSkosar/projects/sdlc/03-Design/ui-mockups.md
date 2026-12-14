@@ -23,7 +23,7 @@ guid: "af8204f8-4a91-4e68-9ee6-cec5d9de990c"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "ui mockups"
+title: "UI Mockups"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,9 +133,30 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: ST-034-AnnaSkosar -->
 
-# 🎨 UI Mockups
+# UI Mockups
 
-Návrhy obrazoviek (môžu byť odkazy na obrázky alebo nástroje).
+## Displej LCD 20×4
 
----
+| Krok | Text na displeji |
+|---|---|
+| Čakanie | `Dobry den!` / `Stlacte tlacidlo` |
+| Výber tovaru | `CENA: 1 EURO` alebo `CENA: 0,50 EUR` |
+| Vhadzovanie mincí | `Kredit: 1.50 EUR` |
+| Výdavok | `Vydavam mince` |
+| Výdaj tovaru | `Vydavam jedlo` |
+| Málo mincí na výdavok | `Nemam na vydaj` / `Zvolte si produkt` / `Kredit: … EUR` |
+| Koniec | `Dakujeme za nakup!` |
+
+```mermaid
+flowchart LR
+    A["Dobry den!"] --> B["CENA"] --> C["Kredit"] --> D["Vydavam mince"] --> E["Vydavam jedlo"] --> F["Dakujeme za nakup!"]
+    D -. málo mincí .-> G["Nemam na vydaj"] --> E
+```
+
+## Predajný denník
+
+| Dátum | Tovar | Nákupná cena | Predajná cena | Predané ks | Tržba | Zisk |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

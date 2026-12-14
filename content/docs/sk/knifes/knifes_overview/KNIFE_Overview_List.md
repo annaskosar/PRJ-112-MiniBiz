@@ -15,7 +15,7 @@ fm_version_comment: ""
 id: "KNIFE_OVERVIEW_LIST"
 
 # Unikátne UUID – generuje skript
-guid: "c0be6055-aaf6-4f67-9a88-09dd467bbe61"
+guid: "5480dfde-6115-44d6-9bfb-f6a0b8052b47"
 
 
 # 🧭 CONTEXT ---------------------------------------------------------
@@ -135,7 +135,7 @@ fm_reserved2: ""
 # 🗂 KNIFE Overview – List
 
 <!-- fm-visible: start -->
-> **GUID:** `c0be6055-aaf6-4f67-9a88-09dd467bbe61`
+> **GUID:** `5480dfde-6115-44d6-9bfb-f6a0b8052b47`
 > **Status:** `backlog` · **Author:** Roman Kazička · **License:** CC-BY-NC-SA-4.0
 <!-- fm-visible: end -->
 

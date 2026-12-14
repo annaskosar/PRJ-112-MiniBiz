@@ -23,7 +23,7 @@ guid: "a00d7382-926a-4b15-9260-c89d68a558e6"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "api reference"
+title: "API Reference"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,9 +133,18 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: ST-034-AnnaSkosar -->
 
-# 🔌 API Reference
+# API Reference
 
-Endpointy, payloady, príklady požiadaviek a odpovedí.
+Automat nemá softvérové API – rozhraním sú tlačidlá, mince a displej.
 
----
+| Vstup / výstup | Hodnoty |
+|---|---|
+| Tlačidlá | 1–4 (pozície tovaru) |
+| Ceny | pozície 1–2 = 1 €, pozície 3–4 = 0,50 € |
+| Prijímané mince | 0,50 €, 1 €, 2 € |
+| Vydávané mince | 0,50 €, 1 €, 2 € |
+| Displej | cena, kredit, stav nákupu |
+
+Zapojenie pinov je v [Code Structure](../04-Implementation/code-structure.md).
+
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

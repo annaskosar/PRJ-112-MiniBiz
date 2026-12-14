@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,9 +133,13 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: ST-034-AnnaSkosar -->
 
-# # 08 Documentation
+# 08 Documentation
 
-Príručky, referencie a podklady na odovzdanie.
+| Stránka | Obsah |
+|---|---|
+| [User Guide](./user-guide.md) | návod pre dieťa a rodiča |
+| [API Reference](./api-reference.md) | vstupy a výstupy automatu |
+| [How To](../../7ds/07.D7-LessonLearned/06.HowTo/index.md) | ako doplniť automat a viesť denník |
+| [Troubleshooting](../../7ds/07.D7-LessonLearned/07.TroubleShooting/index.md) | riešenie problémov |
 
----
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

@@ -23,7 +23,7 @@ guid: "96047ab5-2189-46a2-acec-d962054fed37"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "impact analysis"
+title: "Impact Analysis"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,9 +133,14 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: ST-034-AnnaSkosar -->
 
-# 📐 Impact Analysis
+# Impact Analysis
 
-Aký dopad má zmena na rozsah, čas, náklady, riziká a kvalitu.
+| | CR1 – evidencia na papieri | CR2 – časový limit | CR3 – nastaviteľné ceny |
+|---|---|---|---|
+| **Rozsah** | + predajný denník | úprava programu | úprava programu a ovládania |
+| **Čas** | malý | malý | stredný |
+| **Náklady** | tlač denníka | žiadne | možný väčší displej |
+| **Riziká** | dieťa zabudne zapisovať | žiadne nové | zložitejšie ovládanie |
+| **Kvalita** | ↑ učenie | ↑ spoľahlivosť | ↑ hodnota hry |
 
----
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

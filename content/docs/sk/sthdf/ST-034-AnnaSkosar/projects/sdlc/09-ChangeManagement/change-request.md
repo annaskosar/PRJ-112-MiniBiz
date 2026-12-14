@@ -23,7 +23,7 @@ guid: "67478897-5f0c-4ede-b5e3-a898086bb0d2"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "change request"
+title: "Change Request"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,9 +133,12 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: ST-034-AnnaSkosar -->
 
-# 🔄 Change Request
+# Change Request
 
-Popíš navrhovanú zmenu, dôvod, priority a schvaľovanie.
+| ID | Zmena | Dôvod | Stav |
+|---|---|---|---|
+| CR1 | Evidencia cien a tržby na papieri namiesto úpravy programu | dieťa sa naučí viac, produkt je lacnejší (DEC8) | ✅ schválená |
+| CR2 | Časový limit pri výdaji | automat sa nezasekne pri prázdnej pozícii | 📝 navrhnutá |
+| CR3 | Ceny nastaviteľné dieťaťom | želanie detí, viac podnikateľských rozhodnutí | 📝 navrhnutá |
 
----
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

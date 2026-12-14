@@ -23,7 +23,7 @@ guid: "e003f74f-52f4-4146-939a-df3d00eadc4f"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "setup instructions"
+title: "Setup Instructions"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,9 +133,13 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: ST-034-AnnaSkosar -->
 
-# ⚙️ Setup Instructions
+# Setup Instructions
 
-Kroky na spustenie projektu lokálne (prerequisites, príkazy, env).
+1. Nainštalovať **Arduino IDE**.
+2. Pridať knižnice **LiquidCrystal_I2C** a **Servo**.
+3. Zvoliť dosku **Arduino Mega 2560** a port.
+4. Pripojiť Arduino cez USB a nahrať program.
+5. Pripojiť adaptér **12 V / 3 A** a zapnúť automat.
+6. Na displeji sa zobrazí `Dobry den!` – automat je pripravený.
 
----
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

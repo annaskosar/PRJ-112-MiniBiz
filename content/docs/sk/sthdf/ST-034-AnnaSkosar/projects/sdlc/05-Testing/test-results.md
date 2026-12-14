@@ -23,7 +23,7 @@ guid: "f8ec1c50-df8e-490b-b134-7789ce2d204e"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "test results"
+title: "Test Results"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,9 +133,20 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: ST-034-AnnaSkosar -->
 
-# 📊 Test Results
+# Test Results
 
-Zhrnutie výsledkov testovania (reporty, screenshoty, metriky).
+| ID | Výsledok |
+|---|---|
+| T1 | ✅ |
+| T2 | ✅ |
+| T3 | ✅ |
+| T4 | ✅ |
+| T5 | ⚠️ neošetrené (riziko R1) |
+| T6 | 🔮 18 z 20 |
+| T7 | 🔮 treba zabrúsiť hrany a zaistiť zadnú stenu |
 
----
+**Zhrnutie:** automat prijíma a vydáva mince 0,50 €, 1 € a 2 € a vydáva tovar zo všetkých 4 pozícií. Podrobnosti a pilotný test s deťmi sú v [D6](../../7ds/06.D6-Verification-Testing/index.md).
+
+*🔮 = predpokladaný výsledok, overíme pilotným testom.*
+
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

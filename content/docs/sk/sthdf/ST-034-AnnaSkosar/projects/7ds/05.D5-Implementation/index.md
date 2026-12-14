@@ -177,6 +177,10 @@ Na dve roly netreba meniť program – stačí automat a denník (rozhodnutie DE
 
 *Hotový automat MiniBiz*
 
+<video controls width="100%" src={require('../../sdlc/06-Deployment/video/minibiz-video.mp4').default}></video>
+
+*Video – MiniBiz v prevádzke*
+
 Fotodokumentácia stavby → [SDLC 04 Implementation](../../sdlc/04-Implementation/index.md)
 
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

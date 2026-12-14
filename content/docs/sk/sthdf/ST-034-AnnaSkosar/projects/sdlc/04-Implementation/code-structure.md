@@ -23,7 +23,7 @@ guid: "69503bed-34e9-4d86-8d49-32a316397ced"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "code structure"
+title: "Code Structure"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,9 +133,28 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: ST-034-AnnaSkosar -->
 
-# 🧩 Code Structure
+# Code Structure
 
-Katalóg modulov/komponentov, adresárová štruktúra a konvencie.
+## Funkcie programu (Arduino C/C++)
 
----
+| Funkcia | Úloha |
+|---|---|
+| `setup()` | nastaví piny, servá, prerušenia a displej |
+| `loop()` | výber tovaru → príjem mincí → výdavok → výdaj tovaru → poďakovanie |
+| `drop()` | vysunie jednu mincu (0,50 €, 1 € alebo 2 €) |
+| `drop50()`, `drop100()`, `drop200()` | prerušenia – odpočítajú vydanú mincu z výdavku |
+| `food()` | točí pružinou, kým snímač nezachytí vypadnutý tovar |
+
+## Piny
+
+| Časť | Piny |
+|---|---|
+| Tlačidlá pozícií 1–4 | 22, 23, 24, 25 |
+| Snímače výdaja tovaru 1–4 | 30, 31, 32, 33 |
+| Servá výdaja tovaru 1–4 (MG995) | 3, 4, 5, 6 |
+| Snímače prijatých mincí 0,50 € / 1 € / 2 € | 40, 42, 41 |
+| Snímače vydaných mincí 0,50 € / 1 € / 2 € | 19, 18, 2 |
+| Servá výdaja mincí 0,50 € / 1 € / 2 € (SG90) | 9, 8, 10 |
+| Displej LCD (I2C, adresa 0x27) | SDA 20, SCL 21 |
+
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

@@ -23,7 +23,7 @@ guid: "e397b75e-64be-4d84-ad9d-4cb0076cfedb"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "architecture diagram"
+title: "Architecture Diagram"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,9 +133,19 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: ST-034-AnnaSkosar -->
 
-# 🏗️ Architecture Diagram
+# Architecture Diagram
 
-Vlož odkaz/obrázok architektonického diagramu a krátky popis.
+```mermaid
+flowchart LR
+    TL["Tlačidlá 1×4"] --> AR["Arduino Mega 2560"]
+    MI["Mincovník + IR snímače"] --> AR
+    AR --> LCD["Displej LCD 20×4"]
+    AR --> VT["Výdaj tovaru<br/>4× servo MG995"]
+    AR --> VM["Výdaj mincí<br/>3× servo SG90"]
+    VT --> ST["IR snímače výdaja"] --> AR
+    NA["Adaptér 12 V + menič 5 V"] -.-> AR
+```
 
----
+Arduino číta tlačidlá a snímače mincí, počíta kredit a ovláda servá na výdaj mincí a tovaru. Displej zobrazuje cenu a kredit. Napájanie je z adaptéra 12 V, periférie idú cez menič na 5 V.
+
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

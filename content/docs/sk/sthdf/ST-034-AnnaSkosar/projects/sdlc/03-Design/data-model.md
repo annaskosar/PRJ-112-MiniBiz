@@ -23,7 +23,7 @@ guid: "bd3e3118-6549-4c7d-9ad0-9e4ce0a443e4"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "data model"
+title: "Data Model"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,9 +133,41 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: ST-034-AnnaSkosar -->
 
-# 🗃️ Data Model
+# Data Model
 
-Entity, vzťahy, kľúče – stručný ER/diagram a popis.
+## Predajný denník
 
----
+```mermaid
+erDiagram
+    TOVAR ||--o{ NAKUP : "nakupuje sa"
+    TOVAR ||--o{ PREDAJ : "predáva sa"
+    TOVAR {
+        string nazov
+        int pozicia
+        decimal predajna_cena
+    }
+    NAKUP {
+        date datum
+        int kusy
+        decimal nakupna_cena
+    }
+    PREDAJ {
+        date datum
+        int kusy
+        decimal trzba
+    }
+```
+
+**Zisk = Tržba − (Nákupná cena × Predané kusy)**
+
+## Dáta v programe
+
+Automat si nepamätá históriu – počas nákupu drží len tri hodnoty, všetky v centoch:
+
+| Premenná | Význam |
+|---|---|
+| `reqPrice` | cena zvoleného tovaru (100 alebo 50) |
+| `curPrice` | vhodený kredit |
+| `disPrice` | výdavok na vydanie |
+
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

@@ -23,7 +23,7 @@ guid: "a967ae77-21eb-4423-ac9a-14701e96d786"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "test cases"
+title: "Test Cases"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,9 +133,16 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: ST-034-AnnaSkosar -->
 
-# ✅ Test Cases
+# Test Cases
 
-Zoznam test scenárov (ID, názov, kroky, očakávaný výsledok).
+| ID | Názov | Kroky | Očakávaný výsledok |
+|---|---|---|---|
+| T1 | Nákup za presnú sumu | stlačiť 1 → vhodiť 1 € | vydá tovar, žiadny výdavok |
+| T2 | Nákup s výdavkom | stlačiť 3 → vhodiť 2 € | vydá 1,50 € a tovar |
+| T3 | Minca pred výberom | vhodiť mincu bez stlačenia tlačidla | automat mincu vráti |
+| T4 | Málo mincí na výdavok | vyprázdniť zásobník → nakúpiť s preplatkom | vydá tovar, ponúkne ďalší za zvyšný kredit |
+| T5 | Prázdna pozícia | vyprázdniť pozíciu → nakúpiť | automat sa nezasekne |
+| T6 | Spoľahlivosť | 20 nákupov za sebou | aspoň 18 bez zaseknutia |
+| T7 | Bezpečnosť | skontrolovať hrany, káble, zadnú stenu | nič nie je v dosahu dieťaťa |
 
----
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

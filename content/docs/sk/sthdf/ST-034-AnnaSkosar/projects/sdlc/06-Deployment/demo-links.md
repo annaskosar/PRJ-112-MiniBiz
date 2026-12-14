@@ -23,7 +23,7 @@ guid: "bd076c70-7503-45b8-ad0d-715b2bbdf61c"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "demo links"
+title: "Demo Links"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,9 +133,18 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: ST-034-AnnaSkosar -->
 
-# 🔗 Demo Links
+# Demo Links
 
-URL na demo, živé prostredie alebo prezentáciu videa.
+| Čo | Odkaz |
+|---|---|
+| GitHub repozitár | [github.com/annaskosar/PRJ-112-MiniBiz](https://github.com/annaskosar/PRJ-112-MiniBiz) |
+| Pitch prezentácia | ✏️ doplníme |
+| Video | ▶️ nižšie |
 
----
+## Video
+
+<video controls width="100%" src={require('./video/minibiz-video.mp4').default}></video>
+
+*MiniBiz v prevádzke*
+
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

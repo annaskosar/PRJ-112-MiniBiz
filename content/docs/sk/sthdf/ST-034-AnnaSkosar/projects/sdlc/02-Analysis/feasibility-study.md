@@ -23,7 +23,7 @@ guid: "0903f0cf-c5da-4881-bdb2-2563254c9040"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "feasibility study"
+title: "Feasibility Study"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,9 +133,12 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: ST-034-AnnaSkosar -->
 
-# 📈 Feasibility Study
+# Feasibility Study
 
-Technická, ekonomická a organizačná uskutočniteľnosť.
+| | Uskutočniteľnosť |
+|---|---|
+| **Technická** | ✅ prototyp funguje – mince, výdavok aj výdaj tovaru |
+| **Ekonomická** | ✅ náklady cca 116 € na kus; predajnú cenu určí cenová kalkulácia (O3) |
+| **Organizačná** | ✅ 2-členný tím, 3–4 h týždenne, hotové do 14. 12. 2026 |
 
----
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)
