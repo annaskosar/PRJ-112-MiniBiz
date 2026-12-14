@@ -124,3 +124,9 @@
 html[data-theme='dark'] {
   --ifm-background-color: #ffa20044 !important;
 }
+/* Mermaid: vypnuté hover udalosti na uzloch diagramov – obchádza chybu
+   "tooltipElem.transition is not a function" (d3-transition v Mermaid). */
+.docusaurus-mermaid-container g.node,
+.docusaurus-mermaid-container g.cluster {
+  pointer-events: none;
+}

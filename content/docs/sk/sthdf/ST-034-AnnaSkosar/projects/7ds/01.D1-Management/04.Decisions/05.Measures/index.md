@@ -23,7 +23,7 @@ guid: "2e7ceb39-419a-44ab-864b-ec39e9334e0b"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "05.Measures"
+title: "Measures"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,7 +135,15 @@ fm_reserved2: ""
 
 # Measures
 
-Sekcia **Measures** – vyplňte obsah podľa potreby.
+Ako zmeriame úspech produktu.
 
----
+| Ukazovateľ | Cieľ |
+|---|---|
+| Počet detí v pilotnom teste | 2–3 |
+| Úspešné nákupy bez zaseknutia | aspoň 90 % (napr. 18 z 20 nákupov) |
+| Dieťa správne vypočíta zisk v denníku | áno, bez pomoci dospelého |
+| Spokojnosť dieťaťa (1–5) | aspoň 4 |
+| Náklady na výrobu jedného kusu | najviac 120 € |
+| Záujem rodičov alebo škôl | aspoň 3 z 5 oslovených rodičov a 1 škola |
+
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../../index.md)

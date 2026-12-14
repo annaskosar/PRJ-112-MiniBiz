@@ -23,7 +23,7 @@ guid: "f9420ab7-d193-4f7e-8095-1b5e2e01e57b"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "03.Plans Roadmaps"
+title: "Plans & Roadmaps"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,7 +135,14 @@ fm_reserved2: ""
 
 # Plans & Roadmaps
 
-Sekcia **Plans & Roadmaps** – vyplňte obsah podľa potreby.
+Ďalší rozvoj produktu **MiniBiz**.
 
----
+| # | Rozšírenie | Prínos |
+|---|---|---|
+| 1 | Časový limit pri výdaji a evidencia zásob | automat sa nezasekne pri prázdnej pozícii |
+| 2 | Displej s cenami, ktoré si nastaví dieťa | dieťa si samo určuje ceny |
+| 3 | Aplikácia pre rodiča | prehľad výdavkov a zárobkov dieťaťa |
+| 4 | Bezhotovostná „detská karta“ | ďalší krok po minciach |
+| 5 | Odolnejšia a bezpečnejšia konštrukcia | vhodnejšie pre deti |
+
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

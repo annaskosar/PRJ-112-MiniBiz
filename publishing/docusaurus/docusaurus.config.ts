@@ -51,6 +51,10 @@ const config: Config = {
   // (Optional) Plugins — buildInfoPlugin disabled (file not present)
   plugins: [],
 
+  // Mermaid diagramy v Markdown (```mermaid)
+  markdown: { mermaid: true },
+  themes: ['@docusaurus/theme-mermaid'],
+
   themeConfig: {
     docs: {
       sidebar: {

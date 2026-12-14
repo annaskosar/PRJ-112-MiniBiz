@@ -23,7 +23,7 @@ guid: "28352ae6-b1e5-41b2-a5ed-9d6966bfa0ff"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "01.StakeholderAnalysis"
+title: "Stakeholder Analysis"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,7 +135,34 @@ fm_reserved2: ""
 
 # Stakeholder Analysis
 
-Sekcia **Stakeholder Analysis** – vyplňte obsah podľa potreby.
+```mermaid
+flowchart LR
+    D["Dieťa (6–12 r.)"]
+    R["Rodič"]
+    S["Škola / učiteľ"]
+    C["Voľnočasové centrum"]
+    M(["MiniBiz"])
+    T["Tím MiniBiz"]
+    DS["Dodávatelia súčiastok"]
 
----
+    DS -- súčiastky --> T
+    T -- produkt --> M
+    R -- peniaze --> T
+    S -- peniaze --> T
+    C -- peniaze --> T
+    M -- hra a učenie --> D
+    D -- spätná väzba --> T
+    R -- vreckové --> D
+```
+
+| Stakeholder | Rola | Čo od MiniBiz očakáva | Vplyv | Záujem |
+|---|---|---|---|---|
+| **Dieťa (6–12 rokov)** | používateľ – Nakupujúci a Malý podnikateľ | zábavu, jednoduché ovládanie, vlastné zárobky | nízky | vysoký |
+| **Rodič** | kupujúci (B2C) | bezpečnosť, rozumnú cenu, výchovný prínos | vysoký | vysoký |
+| **Škola, učiteľ** | kupujúci (B2B) | pomôcku do vyučovania, odolnosť, viac detí naraz | vysoký | stredný |
+| **Voľnočasové centrum** | kupujúci (B2B) | atrakciu a aktivitu pre deti | stredný | stredný |
+| **Tím MiniBiz** | výrobca a predajca | predajný a udržateľný produkt | vysoký | vysoký |
+| **Dodávatelia súčiastok** | dodávateľ | odbyt súčiastok | nízky | nízky |
+| **Konkurencia** | vzdelávacie hračky a aplikácie | – (ovplyvňuje cenu a záujem) | stredný | nízky |
+
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

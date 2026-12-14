@@ -23,7 +23,7 @@ guid: "54bfad57-d335-4f1f-967c-d48391b39e7f"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "03.SWOT"
+title: "SWOT"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,7 +135,10 @@ fm_reserved2: ""
 
 # SWOT
 
-Sekcia **SWOT** – vyplňte obsah podľa potreby.
+| 💪 Silné stránky | ⚠️ Slabé stránky |
+|---|---|
+| funkčný prototyp<br/>spojenie hry, techniky a vzdelávania<br/>dve roly v jednom produkte | pevné ceny v automate<br/>automat nepozná stav zásob<br/>triedenie mincí len podľa priemeru |
+| **🚀 Príležitosti** | **🌩️ Hrozby** |
+| domácnosti, školy, vzdelávacie centrá<br/>záujem o finančnú gramotnosť | konkurencia vzdelávacích hračiek a aplikácií<br/>bezpečnostné požiadavky na detské produkty<br/>nízka ochota rodičov platiť za vzdelávacie hračky |
 
----
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../../index.md)

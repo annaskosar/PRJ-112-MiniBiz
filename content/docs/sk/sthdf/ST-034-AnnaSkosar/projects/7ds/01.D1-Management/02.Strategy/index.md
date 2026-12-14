@@ -23,7 +23,7 @@ guid: "4c7aad0c-97ff-4e3a-bd07-ca46f884f2b2"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "02.Strategy"
+title: "Strategy"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,7 +135,12 @@ fm_reserved2: ""
 
 # Strategy
 
-Sekcia **Strategy** – vyplňte obsah podľa potreby.
+| | |
+|---|---|
+| **Cieľová skupina** | deti 6–12 rokov a ich rodičia (B2C), základné školy, družiny a voľnočasové centrá (B2B) |
+| **Hodnota** | dieťa sa hrou učí hospodáriť s peniazmi a podnikať – na skutočných minciach a skutočnom tovare |
+| **Odlíšenie** | nie je to aplikácia ani pokladnička, ale fyzický automat, pri ktorom dieťa vystrieda rolu zákazníka aj predajcu |
+| **Obchodný model** | predaj automatu rodinám ako darček a školám ako učebná pomôcka; doplnkovo pracovné listy (predajný denník) |
+| **Prístup** | najprv spoľahlivý prototyp a overenie s deťmi, až potom nové funkcie |
 
----
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

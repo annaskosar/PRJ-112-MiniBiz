@@ -23,7 +23,7 @@ guid: "cce8c412-0fd1-4de7-9845-523d690720b2"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "02.D2 Motivation"
+title: "D2 – Motivation"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,7 +135,28 @@ fm_reserved2: ""
 
 # D2 – Motivation
 
-Stakeholderi, dôvody a dopady.
+## Prečo MiniBiz?
 
----
+| | |
+|---|---|
+| **Problém** | Deti dnes často nevidia skutočné peniaze – rodičia platia kartou a mobilom. Nevedia, koľko čo stojí, ani ako sa peniaze zarábajú. |
+| **Príležitosť** | Rodičia aj školy hľadajú spôsob, ako deti naučiť finančnú gramotnosť. Väčšina riešení sú aplikácie alebo knihy. |
+| **Riešenie** | **MiniBiz** – fyzický automat, pri ktorom si dieťa vyskúša nakupovanie aj vlastný malý biznis so skutočnými mincami a tovarom. |
+| **Prečo práve my** | Máme funkčný prototyp automatu – netreba ho vyvíjať od nuly, stačí mu dať nový účel. |
+
+## Dopady
+
+| Pre koho | Dopad |
+|---|---|
+| Dieťa | rozumie hodnote peňazí, vie si naplánovať výdavky, vyskúša si podnikanie |
+| Rodič | jednoduchý spôsob, ako dieťa učiť o peniazoch doma |
+| Škola | praktická pomôcka na hodiny finančnej gramotnosti |
+| Tím MiniBiz | produkt s dvoma trhmi – rodiny (B2C) a školy (B2B) |
+
+## Obsah
+
+| Stránka | Obsah |
+|---|---|
+| [Stakeholder Analysis](./01.StakeholderAnalysis/index.md) | zainteresované strany, ich očakávania, vplyv a záujem |
+
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

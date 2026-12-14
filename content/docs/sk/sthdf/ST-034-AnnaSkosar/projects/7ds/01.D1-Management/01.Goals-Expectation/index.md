@@ -23,7 +23,7 @@ guid: "76239c44-4b57-4452-b4da-defa682f5cfa"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "01.Goals Expectation"
+title: "Goals & Expectations"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,7 +135,46 @@ fm_reserved2: ""
 
 # Goals & Expectations
 
-Sekcia **Goals & Expectations** – vyplňte obsah podľa potreby.
+Biznisové ciele produktu **MiniBiz** (Goal) a výstupy, ktoré ich napĺňajú (Objective).
 
----
+```mermaid
+flowchart LR
+  G1["«Goal»<br/>Naučiť deti hospodáriť s peniazmi"]
+  G2["«Goal»<br/>Prvá skúsenosť s podnikaním"]
+  G3["«Goal»<br/>Cenovo dostupný produkt pre rodiny a školy"]
+  G4["«Goal»<br/>Bezpečný a odolný produkt pre deti"]
+  O1["📄 «Objective»<br/>Funkčný prototyp MiniBiz"]
+  O2["📄 «Objective»<br/>Predajný denník"]
+  O3["📄 «Objective»<br/>Cenová kalkulácia"]
+  O4["📄 «Objective»<br/>Pilotný test s deťmi"]
+  O5["📄 «Objective»<br/>Biznis model"]
+  O1 -.->|"«realize»"| G1
+  O1 -.->|"«realize»"| G2
+  O2 -.->|"«realize»"| G2
+  O3 -.->|"«realize»"| G3
+  O4 -.->|"«realize»"| G1
+  O4 -.->|"«realize»"| G2
+  O4 -.->|"«realize»"| G4
+  O5 -.->|"«realize»"| G3
+```
+
+## Ciele
+
+| | Cieľ | Popis |
+|---|---|---|
+| **G1** | Naučiť deti hospodáriť s peniazmi | Dieťa si cez nákup za vlastné vreckové osvojí hodnotu peňazí a zodpovedné rozhodovanie o výdavkoch. |
+| **G2** | Dať deťom prvú skúsenosť s podnikaním | V režime Malý podnikateľ dieťa nakupuje tovar, dopĺňa ho, rozhoduje o cenách a počíta zisk. |
+| **G3** | Cenovo dostupný produkt pre rodiny a školy | Lacnejšia alternatíva k drahým vzdelávacím pomôckam, postavená z bežne dostupných súčiastok. |
+| **G4** | Bezpečný a odolný produkt pre deti | Krytá elektronika a mechanika, stabilná konštrukcia, napájanie z adaptéra. |
+
+## Výstupy
+
+| | Výstup | Popis | Napĺňa |
+|---|---|---|---|
+| **O1** | Funkčný prototyp MiniBiz | Automat so 4 produktmi, platbou mincami a výdavkom. | G1, G2 |
+| **O2** | Predajný denník | Tabuľka pre dieťa: nákupná cena, predajná cena, tržba, zisk. | G2 |
+| **O3** | Cenová kalkulácia | Náklady na výrobu jedného kusu a návrh predajnej ceny. | G3 |
+| **O4** | Pilotný test s deťmi | Overenie oboch režimov s 2–3 deťmi a zber spätnej väzby. | G1, G2, G4 |
+| **O5** | Biznis model | Komu a ako predávať: rodiny (B2C), školy a centrá (B2B). | G3 |
+
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

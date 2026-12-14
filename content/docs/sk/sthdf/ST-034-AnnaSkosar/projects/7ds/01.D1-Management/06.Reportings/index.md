@@ -23,7 +23,7 @@ guid: "4db4eca9-6d2d-40ac-b726-8c0cec48e140"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "06.Reportings"
+title: "Reportings"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,7 +135,14 @@ fm_reserved2: ""
 
 # Reportings
 
-Sekcia **Reportings** – vyplňte obsah podľa potreby.
+Stav biznisových míľnikov.
 
----
+| Míľnik | Stav |
+|---|---|
+| Funkčný prototyp | ✅ existuje |
+| Predajný denník | ✏️ doplniť |
+| Cenová kalkulácia | ✏️ doplniť |
+| Pilotný test s deťmi | ✏️ doplniť |
+| Biznis model | ✏️ doplniť |
+
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

@@ -23,7 +23,7 @@ guid: "271082e1-0958-4a39-ae32-3c856e2e2c1b"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "04.Risks"
+title: "Risks"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,7 +135,15 @@ fm_reserved2: ""
 
 # Risks
 
-Sekcia **Risks** – vyplňte obsah podľa potreby.
+| | Riziko | Opatrenie |
+|---|---|---|
+| **R1** | Prázdna pozícia zasekne automat | Dieťa ako „podnikateľ“ kontroluje zásoby – súčasť hry. |
+| **R2** | Jedna minca sa započíta viackrát | Známe obmedzenie, overí ho pilotný test. |
+| **R3** | Nedostatok mincí na výdavok | Dieťa dopĺňa mince do zásobníka. |
+| **R4** | Preťaženie 5 V vetvy | Odmerať odber. |
+| **R5** | Cudzie mince rovnakého priemeru | Známe obmedzenie. |
+| **R6** | Bezpečnosť pre deti | Kryt elektroniky, žiadne voľné káble ani malé diely, napájanie z adaptéra. |
+| **R7** | Deti stratia záujem po pár dňoch | Striedať tovar a pridávať výzvy (napr. „zarob 2 € za týždeň“). |
+| **R8** | Rodičia nebudú ochotní zaplatiť cenu | Cenová kalkulácia (O3), lacné súčiastky, ponuka pre školy (B2B). |
 
----
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../../index.md)

@@ -23,7 +23,7 @@ guid: "fb51330e-b9c1-4b62-8306-8328303b6101"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "02.Plans Milestones"
+title: "Plans & Milestones"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,7 +135,22 @@ fm_reserved2: ""
 
 # Plans & Milestones
 
-Sekcia **Plans & Milestones** – vyplňte obsah podľa potreby.
+Biznisové míľniky produktu **MiniBiz**.
 
----
+```mermaid
+flowchart LR
+  M1("Funkčný prototyp MiniBiz") --> M2("Predajný denník pre dieťa")
+  M2 --> M3("Cenová kalkulácia jedného kusu")
+  M3 --> M4("Pilotný test s deťmi")
+  M4 --> M5("Biznis model")
+```
+
+| # | Míľnik | Výstup | Termín |
+|---|---|---|---|
+| 1 | Funkčný prototyp MiniBiz | O1 | 1. 11. – 15. 11. 2026 |
+| 2 | Predajný denník pre dieťa | O2 | 16. 11. – 22. 11. 2026 |
+| 3 | Cenová kalkulácia jedného kusu | O3 | 23. 11. – 29. 11. 2026 |
+| 4 | Pilotný test s deťmi (oba režimy) | O4 | 30. 11. – 7. 12. 2026 |
+| 5 | Biznis model (B2C rodiny, B2B školy) | O5 | 8. 12. – 14. 12. 2026 |
+
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

@@ -23,7 +23,7 @@ guid: "b8f4ba8d-8375-4f7e-b065-bd049b7be1fc"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "05.WorkActivitiesEvidence"
+title: "Work Activities Evidence"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,7 +135,19 @@ fm_reserved2: ""
 
 # Work Activities Evidence
 
-Záznamy o aktivitách, skriptoch a výstupoch.
+## Tím a roly
 
----
+| ST ID | Meno | Rola | Kompetencie |
+|---|---|---|---|
+| ST060 | Adam Jurčišin | Technická analýza a dokumentácia | Arduino, elektronika, konštrukcia, KNIFE |
+| ST034 | Anna Skosar | Systémové modelovanie | Enterprise Architect, use casy, rozhodnutia, SWOT |
+
+**Odhad práce:** 3–4 hodiny týždenne na člena tímu.
+
+## Záznamy
+
+| Dátum | Kto | Čo | Výsledok |
+|---|---|---|---|
+| | | | |
+
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)
