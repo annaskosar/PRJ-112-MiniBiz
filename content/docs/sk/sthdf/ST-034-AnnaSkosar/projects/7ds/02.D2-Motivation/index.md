@@ -142,7 +142,7 @@ fm_reserved2: ""
 | **Problém** | Deti dnes často nevidia skutočné peniaze – rodičia platia kartou a mobilom. Nevedia, koľko čo stojí, ani ako sa peniaze zarábajú. |
 | **Príležitosť** | Rodičia aj školy hľadajú spôsob, ako deti naučiť finančnú gramotnosť. Väčšina riešení sú aplikácie alebo knihy. |
 | **Riešenie** | **MiniBiz** – fyzický automat, pri ktorom si dieťa vyskúša nakupovanie aj vlastný malý biznis so skutočnými mincami a tovarom. |
-| **Prečo práve my** | Máme funkčný prototyp automatu – netreba ho vyvíjať od nuly, stačí mu dať nový účel. |
+| **Prečo práve my** | Postavili sme vlastný funkčný prototyp MiniBiz, takže vieme, koľko stojí a ako funguje. |
 
 ## Dopady
 

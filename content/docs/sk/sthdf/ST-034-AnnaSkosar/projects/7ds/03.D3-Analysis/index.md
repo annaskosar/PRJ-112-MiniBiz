@@ -23,7 +23,7 @@ guid: "a12f3507-763d-4250-a8bc-290a3ecd238a"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "03.D3 Analysis"
+title: "D3 – Analysis"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,7 +135,61 @@ fm_reserved2: ""
 
 # D3 – Analysis
 
-Zdroje, analýzy a vstupy.
+## Prípady použitia – dve roly dieťaťa
 
----
+```mermaid
+flowchart LR
+    N["🧒 Nakupujúci"]
+    P["🧑‍💼 Malý podnikateľ"]
+    subgraph MB["MiniBiz"]
+        U1(["Vybrať tovar"])
+        U2(["Vhodiť mince"])
+        U3(["Prevziať tovar a výdavok"])
+        U4(["Nakúpiť a doplniť tovar"])
+        U5(["Rozhodnúť o cene – pozícia 1 € / 0,50 €"])
+        U6(["Vybrať tržbu"])
+        U7(["Zapísať do denníka a spočítať zisk"])
+    end
+    N --- U1
+    N --- U2
+    N --- U3
+    P --- U4
+    P --- U5
+    P --- U6
+    P --- U7
+```
+
+| Rola | Čo robí s MiniBiz |
+|---|---|
+| **Nakupujúci** | vyberie tovar tlačidlom 1–4, vhodí mince (0,50 €, 1 €, 2 €), dostane tovar a výdavok |
+| **Malý podnikateľ** | nakúpi tovar, rozhodne, čo dá na pozície za 1 € a čo za 0,50 €, doplní automat, vyberie tržbu, zapíše ju do predajného denníka a spočíta zisk |
+
+## Požiadavky na produkt
+
+| # | Požiadavka | Typ |
+|---|---|---|
+| P1 | Automat predá tovar za mince 0,50 €, 1 € a 2 € a vydá výdavok | funkčná |
+| P2 | Dieťa automat ovláda samo, bez pomoci dospelého | použiteľnosť |
+| P3 | Tovar a mince sa dajú jednoducho doplniť | funkčná |
+| P4 | Ku každému automatu patrí predajný denník | biznisová |
+| P5 | Žiadne ostré hrany, malé diely ani odkrytá elektronika | bezpečnosť |
+| P6 | Náklady najviac 120 € na kus | biznisová |
+
+## Analýza trhu a konkurencie
+
+| Alternatíva | Výhoda | Nevýhoda oproti MiniBiz |
+|---|---|---|
+| Detská pokladňa / hra na obchod | lacná | hracie peniaze, nič sa naozaj nepredá |
+| Aplikácie na vreckové | prehľad pre rodiča | len čísla na obrazovke, dieťa nedrží peniaze v ruke |
+| Spoločenské hry o peniazoch | zábava v rodine | len hra, nie skutočný nákup a predaj |
+| Klasická pokladnička | učí sporiť | neučí míňať, predávať ani počítať zisk |
+
+**Záver:** MiniBiz ako jediný spája skutočné peniaze, skutočný tovar a obe roly – zákazníka aj predajcu.
+
+## Obsah
+
+| Stránka | Obsah |
+|---|---|
+| [Resources](./01.Resources/index.md) | ľudia, čas, financie a nástroje |
+
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

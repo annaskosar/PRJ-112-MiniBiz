@@ -23,7 +23,7 @@ guid: "d2eaac3d-2c54-4da1-996b-025e2dfb3657"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "01.Resources"
+title: "Resources"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,7 +135,13 @@ fm_reserved2: ""
 
 # Resources
 
-Ľudia, čas, financie a iné zdroje.
+| Zdroj | Popis |
+|---|---|
+| **Ľudia** | Anna Skosar (ST034) – modelovanie a biznis; Adam Jurčišin (ST060) – technika a dokumentácia |
+| **Čas** | 1. 11. – 14. 12. 2026, 3–4 hodiny týždenne na člena tímu |
+| **Financie** | jeden kus cca 116 € (kusovník v D1) + tovar na pilotný test |
+| **Prototyp** | nový automat MiniBiz, ktorý sme postavili |
+| **Nástroje** | Arduino IDE, Autodesk Inventor + 3D tlač, Enterprise Architect, GitHub, Docusaurus |
+| **Ľudia na test** | 2–3 deti a ich rodičia na pilotný test |
 
----
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)
