@@ -23,7 +23,7 @@ guid: "2898dd7a-016a-485e-939a-befc4942bebc"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "pitch presentation"
+title: "Pitch Presentation"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -136,22 +136,63 @@ fm_reserved2: ""
 # 🎤 Pitch Presentation
 
 ## 1. Problém
-- aký problém riešime
+
+Deti dnes vidia, ako rodičia platia kartou, mobilom alebo hodinkami. Peniaze sa pre ne stali neviditeľnými – nevidia, ako ubúdajú, ani odkiaľ sa berú. Nevedia, koľko veci stoja, a nechápu rozdiel medzi tržbou a ziskom. Finančná gramotnosť je na Slovensku povinná, no v škole sa učí najmä teoreticky.
+
+> *Čo povedať:* „Kto z vás vie, koľko stojí rožok? A vie to aj vaše 8-ročné dieťa, keď všetko platíte mobilom?“
 
 ## 2. Riešenie
-- čo ponúkame
+
+**MiniBiz** – predajný automat, pri ktorom si dieťa vyskúša skutočný obchod:
+
+- **režim Nakupujúci** – míňa vlastné vreckové a rozhoduje sa, čo si kúpi,
+- **režim Malý podnikateľ** – nakúpi tovar, určí cenu (pozícia za 1 € alebo 0,50 €), predáva a do predajného denníka zapíše tržbu a zisk.
+
+Automat prijíma mince 0,50 €, 1 € a 2 € a vydá výdavok. K nemu patrí predajný denník a návod.
+
+> *Demo:* krátke [video automatu v prevádzke](../../projects/sdlc/06-Deployment/demo-links.md) (1:25).
 
 ## 3. Hodnota
-- kto z toho profituje a ako
+
+| Kto | Čo získa |
+|---|---|
+| **Dieťa** | zábavu, vlastné zárobky, pochopenie hodnoty peňazí |
+| **Rodič** | jednoduchý spôsob, ako dieťa učiť o peniazoch doma |
+| **Škola** | praktickú pomôcku na hodiny finančnej gramotnosti |
+
+Na rozdiel od aplikácií a hracích peňazí spája MiniBiz **skutočné peniaze, skutočný tovar a obe roly**. Podľa OECD PISA 2022 majú lepšie výsledky deti, ktoré sa o peniazoch rozprávajú s rodičmi – MiniBiz takýto rozhovor prirodzene vytvára.
 
 ## 4. Biznis model
-- ako by sme to monetizovali (aj v hypotéze)
+
+- **B2C – rodiny:** predaj automatu ako darček (Vianoce, narodeniny).
+- **B2B – školy a voľnočasové centrá:** cenová ponuka spolu s pracovnými listami pre triedu.
+- **Doplnkový príjem:** predajné denníky a pracovné listy.
+- **Náklady:** cca 116 € na kus; predajnú cenu určí cenová kalkulácia.
 
 ## 5. Tím
-- prečo sme my tí správni ľudia
+
+| | Rola | Prečo práve my |
+|---|---|---|
+| **Anna Skosar (ST034)** | biznis a systémové modelovanie | biznis analýza a AI nástroje v praxi |
+| **Adam Jurčišin (ST060)** | technika a dokumentácia | Arduino, elektronika, konštrukcia |
+
+Spolu pokrývame produkt od nápadu po funkčný prototyp. Automat sme postavili sami – vieme, koľko stojí a ako funguje.
 
 ## 6. Call to action
-- čo potrebujeme od investorov (čas, peniaze, feedback)
+
+Potrebujeme:
+
+- **rodiny a školy** na pilotný test (2–3 deti, 1 trieda),
+- **spätnú väzbu** k cene – koľko by ste za MiniBiz zaplatili?
+- **kontakty na učiteľov** finančnej gramotnosti.
+
+## 📊 Slajdy (5)
+
+1. **Problém** – fotka platby mobilom + otázka „Koľko stojí rožok?“
+2. **Riešenie** – fotka automatu MiniBiz + dve roly
+3. **Demo a hodnota** – video + tabuľka, kto čo získa
+4. **Biznis model** – B2C / B2B, náklady 116 €
+5. **Tím a výzva** – Anna a Adam + čo potrebujeme
 
 ## 🛠️ Štruktúra pitchu
 1. **Problém** – aký problém riešime?
@@ -161,12 +202,8 @@ fm_reserved2: ""
 5. **Výzva** – čo potrebujeme (čas, ľudí, investíciu)?
 
 ## ⏱️ Časovanie
-- Max 5–7 minút na prezentáciu
-- 2–3 minúty Q&A
-
-## 📊 Podklady
-- 3–5 slajdov (stručné, vizuálne)
-- 1 demo / ukážka výsledku
+- **5–7 minút prezentácia** – cca 1 minúta na slajd + 1,5 minúty video
+- **2–3 minúty Q&A**
 
 ## 🧭 Tipy
 - Menej textu, viac vizualizácií
