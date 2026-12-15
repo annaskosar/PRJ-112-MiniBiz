@@ -138,6 +138,6 @@ fm_reserved2: ""
 | KNIFE | Autori | Obsah |
 |---|---|---|
 | Automat na jedlo riadený Arduinom | A. Jurčišin, A. Skosar | technický opis automatu |
-| KNIFE o MiniBiz | | ✏️ téma |
+| [Ako naučiť deti hodnotu peňazí cez hru na obchod](../../../../../students/knowledge-contribution/index.md) | A. Skosar | finančná gramotnosť detí, princíp MiniBiz |
 
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../../index.md)

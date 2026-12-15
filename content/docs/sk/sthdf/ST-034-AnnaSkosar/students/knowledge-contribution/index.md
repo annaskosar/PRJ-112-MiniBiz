@@ -23,7 +23,7 @@ guid: "0646ac60-9f82-4918-9c8f-dfe3d48f3217"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "knowledge contribution"
+title: "Knowledge Contribution"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,37 +135,64 @@ fm_reserved2: ""
 
 # 📚 Knowledge Contribution
 
-Toto deliverable je v systéme reprezentované ako **KNIFE** — samostatný
-príspevok so štandardnou KNIFE štruktúrou (účel, princíp, aplikácia,
-detailný článok, tipy, hodnota).
-
 ## 🔖 Názov a stručný popis
-- Téma, ktorou prispievam
-- Prečo je dôležitá
+- **Téma:** Ako naučiť deti hodnotu peňazí cez hru na obchod
+- **Prečo je dôležitá:** deti dnes vidia najmä platby kartou a mobilom – skutočné peniaze strácajú hmatateľnosť. Finančná gramotnosť sa najlepšie učí praxou.
 
 ## 🎯 Čo rieši (účel, cieľ)
+Dieťa nechápe, koľko veci stoja a ako sa peniaze zarábajú. Cieľom je, aby si to vyskúšalo samo – ako zákazník aj ako predajca.
 
 ## 🧩 Ako to rieši (princíp)
+Princíp **„hraj sa na skutočný obchod“** – skutočné mince, skutočný tovar, jednoduchá evidencia na papieri. Dieťa vystrieda dve roly:
+- **Nakupujúci** – míňa vreckové a rozhoduje sa, čo si kúpi.
+- **Malý podnikateľ** – nakúpi tovar, určí cenu, predáva a počíta zisk.
 
 ## 🧪 Ako to použiť (aplikácia)
-
----
+Doma (rodič + dieťa), v škole na hodinách finančnej gramotnosti alebo vo voľnočasovom centre. Stačí predajný automat **MiniBiz** alebo obyčajná krabica s tovarom a pokladničkou.
 
 ## ⚡ Rýchly návod (Top)
+1. Dieťa dostane vreckové v minciach.
+2. S rodičom nakúpi tovar a zapíše nákupnú cenu.
+3. Rozhodne o predajnej cene (napr. 1 € / 0,50 €).
+4. Predáva rodine a kamarátom.
+5. Raz týždenne spočíta tržbu a zisk: **Zisk = Tržba − Náklady**.
 
 ## 📜 Detailný článok
 
+**Prečo skutočné peniaze** – dieťa ich drží v ruke a vidí, ako ubúdajú.
+
+**Prečo dve roly** – zákazník sa učí míňať rozumne, predajca sa učí, že zisk nie je tržba.
+
+**Prečo spolu s rodičom** – podľa OECD PISA 2022 dosahujú žiaci, ktorí sa s rodičmi pravidelne rozprávajú o výdavkoch, lepšie výsledky vo finančnej gramotnosti (OECD, 2024). Práve to robí MiniBiz: dieťa a rodič spolu počítajú tržbu a zisk.
+
+**Predajný denník**
+
+| Dátum | Tovar | Nákupná cena | Predajná cena | Kusy | Tržba | Zisk |
+|---|---|---|---|---|---|---|
+| 2. 12. | sušienka | 0,30 € | 0,50 € | 4 | 2,00 € | 0,80 € |
+
+**V praxi** – takto to funguje na našom automate MiniBiz: [fotky a video](../../projects/sdlc/06-Deployment/demo-links.md), [návod](../../projects/sdlc/08-Documentation/user-guide.md).
+
 ## 💡 Tipy a poznámky
+- Pri mladších deťoch používať len 2 ceny.
+- Nechať dieťa urobiť chybu – neziskový tovar je najlepšia lekcia.
+- Zisk oslavovať, ale aj sporiť.
 
 ## ✅ Hodnota / Zhrnutie
+Dieťa sa hrou naučí hodnotu peňazí, plánovanie výdavkov a základy podnikania – rozdiel medzi tržbou a ziskom.
 
 ## 🗂️ Taxonómia KNIFE
-- **Kategória:** (napr. IT, Startup, Teamwork)
-- **Typ:** (návod, prípadová štúdia, reflexia)
-- **Tagy:** (kľúčové slová)
+- **Kategória:** Startup, Vzdelávanie
+- **Typ:** návod
+- **Tagy:** finančná gramotnosť, deti, podnikanie, MiniBiz, predajný denník
 
 ## 🌍 Referencie
-- Linky na zdroje, ktoré som použil
+1. [MŠVVaŠ SR – Finančná gramotnosť](https://www.minedu.sk/financna-gramotnost/) – Národný štandard finančnej gramotnosti
+2. [OECD – Student financial literacy (PISA)](https://www.oecd.org/en/topics/sub-issues/student-financial-literacy.html)
+3. [OECD – PISA 2022 Results, Volume IV](https://www.oecd.org/en/publications/pisa-2022-results-volume-iv_5a849c2a-en/full-report/component-9.html)
+4. [Junior Achievement Slovensko](https://www.jaslovensko.sk/)
+5. [ECB – Finančná gramotnosť](https://www.ecb.europa.eu/ecb-and-you/financial_literacy_europe/html/index.sk.html)
+6. [Projekt MiniBiz – GitHub](https://github.com/annaskosar/PRJ-112-MiniBiz)
 
 ## Navigácia
 - [↩️ Späť](../index.md)
