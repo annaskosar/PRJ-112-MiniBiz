@@ -171,6 +171,10 @@ fm_reserved2: ""
 
 *Diagram z modelu v Enterprise Architect – Nákup tovaru 3 (0,50 €) zaplatený 2 €*
 
+![Stavový automat nákupu](./img/ea-stavovy-automat.png)
+
+*Diagram z modelu v Enterprise Architect – Stavový automat nákupu*
+
 ## 5. Technická stavba
 
 ![Technická stavba](./img/ea-technicka-stavba.png)

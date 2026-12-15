@@ -162,6 +162,10 @@ Stavba automatu **MiniBiz** – postup a fotodokumentácia. Podrobný opis kroko
 | ![Triediace otvory a IR snímače](./img/mincovnik-snimace.jpg) | ![Šikmá plošina na výdaj mincí](./img/plosina-mince.jpg) |
 | *Triediace otvory a IR snímače* | *Šikmá plošina na výdaj mincí* |
 
+![Triedenie mince](./img/ea-triedenie-mince.png)
+
+*Diagram z modelu v Enterprise Architect – Triedenie mince*
+
 ## 4. Elektronika
 
 | | |
@@ -174,5 +178,9 @@ Stavba automatu **MiniBiz** – postup a fotodokumentácia. Podrobný opis kroko
 ![Menič, svorky a DC konektory](./img/napajanie.jpg)
 
 *Menič, svorky a DC konektory*
+
+![Schéma napájania](./img/schema-napajania.png)
+
+*Bloková schéma napájania*
 
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)
