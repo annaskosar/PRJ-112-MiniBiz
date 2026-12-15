@@ -153,6 +153,10 @@ Dieťa často nevie:
 
 **Cieľom** je, aby si dieťa tieto veci samo vyskúšalo – v bezpečnom prostredí, s malými sumami a s rodičom po boku. Raz ako zákazník, ktorý sa rozhoduje, za čo minie vreckové, inokedy ako predajca, ktorý musí nakúpiť tovar, určiť cenu a na konci zistiť, či zarobil.
 
+![Problém](../../projects/7ds/04.D4-Design/img/koncept-problem.jpg)
+
+*Náčrt – dieťa nevie, ako s peniazmi hospodáriť*
+
 ## 🧩 Ako to rieši (princíp)
 
 Princíp **„hraj sa na skutočný obchod“** stojí na troch pilieroch:
@@ -193,6 +197,10 @@ Keď dieťa platí kartou rodiča, peniaze „nemiznú“. Keď platí vlastným
 ### Prečo dve roly
 
 Väčšina detí pozná peniaze len z pohľadu zákazníka. Rola predajcu im ukáže druhú stranu: tovar niečo stojí, cena musí pokryť náklady a nie všetko sa predá. Dieťa tak pochopí, prečo veci v obchode stoja toľko, koľko stoja.
+
+![Dve roly dieťaťa](../../projects/7ds/04.D4-Design/img/koncept-dve-roly.jpg)
+
+*Náčrt – dve roly dieťaťa pri automate MiniBiz*
 
 ### Prečo spolu s rodičom
 

@@ -167,6 +167,10 @@ Finančná gramotnosť je na Slovensku povinnou súčasťou vzdelávania, no det
 **Aký problém rieši:**
 Deti dnes vidia najmä platby kartou a mobilom – peniaze strácajú hmatateľnosť. Dieťa nevie, koľko veci stoja, ako sa peniaze zarábajú, ani aký je rozdiel medzi tržbou a ziskom.
 
+![Problém](../../projects/7ds/04.D4-Design/img/koncept-problem.jpg)
+
+*Náčrt – dieťa nevie, ako s peniazmi hospodáriť*
+
 ### 4️⃣ Cieľ a pridaná hodnota projektu
 
 **Finálny cieľ:**
@@ -192,6 +196,10 @@ MiniBiz tvoria tri časti:
 | **Automat MiniBiz** | 4 pozície na tovar (1–2 za 1 €, 3–4 za 0,50 €), mincovník na 0,50 €, 1 € a 2 € s výdavkom, displej s cenou a kreditom |
 | **Predajný denník** | pracovný list, do ktorého dieťa zapisuje nákupy, predaje, tržbu a zisk |
 | **Návod** | ako hrať v oboch režimoch a ako bezpečne dopĺňať automat |
+
+![Dve roly dieťaťa](../../projects/7ds/04.D4-Design/img/koncept-dve-roly.jpg)
+
+*Náčrt – dve roly dieťaťa pri automate MiniBiz*
 
 **Technológie:** Arduino Mega 2560 (C/C++), servá MG995 a SG90, IR snímače FC-51, LCD 20×4, mincovník z 3D tlače (Autodesk Inventor), konštrukcia z dreva, sololitu a plexiskla, napájanie 12 V.
 
