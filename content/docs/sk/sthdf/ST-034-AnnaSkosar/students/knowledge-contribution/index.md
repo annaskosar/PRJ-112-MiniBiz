@@ -37,6 +37,7 @@ author: "Anna Skosar"
 # Zoznam autorov – generuje skript
 authors:
   - "Anna Skosar"
+  - "Adam Jurčišin"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
