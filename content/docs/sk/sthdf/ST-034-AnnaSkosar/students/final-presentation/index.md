@@ -135,6 +135,8 @@ fm_reserved2: ""
 
 # 🎬 Final Presentation
 
+📥 **[Stiahnuť prezentáciu (PowerPoint)](./MiniBiz-Final.pptx)** – 12 snímok, cca 11,5 minúty
+
 ## 🔖 Stav projektu
 
 Automat **MiniBiz** je postavený a funguje – prijíma mince 0,50 €, 1 € a 2 €, vydáva výdavok aj tovar zo všetkých 4 pozícií. K automatu sme dodali predajný denník a návod pre dve roly dieťaťa. Pilotný test s deťmi máme naplánovaný, výsledky sú zatiaľ predpoklad. Ošetrenie prázdnej pozície je ďalšie plánované vylepšenie.

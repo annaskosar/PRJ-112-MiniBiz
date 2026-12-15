@@ -135,6 +135,8 @@ fm_reserved2: ""
 
 # 🎤 Pitch Presentation
 
+📥 **[Stiahnuť prezentáciu (PowerPoint)](./MiniBiz-Pitch.pptx)** – 6 snímok, cca 6,5 minúty
+
 ## 1. Problém
 
 Deti dnes vidia, ako rodičia platia kartou, mobilom alebo hodinkami. Peniaze sa pre ne stali neviditeľnými – nevidia, ako ubúdajú, ani odkiaľ sa berú. Nevedia, koľko veci stoja, a nechápu rozdiel medzi tržbou a ziskom. Finančná gramotnosť je na Slovensku povinná, no v škole sa učí najmä teoreticky.
