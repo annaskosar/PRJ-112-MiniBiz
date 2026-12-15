@@ -188,4 +188,8 @@ fm_reserved2: ""
 | Napájanie | adaptér 12 V, menič na 5 V, LED osvetlenie |
 | Bezpečnosť | elektronika za zadnou stenou, prístup má len dospelý |
 
+![ABB → SBB](./img/ea-abb-sbb.png)
+
+*Diagram z modelu v Enterprise Architect – ABB → SBB*
+
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)
