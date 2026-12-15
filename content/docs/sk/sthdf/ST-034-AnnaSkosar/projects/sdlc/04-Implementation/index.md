@@ -152,6 +152,10 @@ Stavba automatu **MiniBiz** – postup a fotodokumentácia. Podrobný opis kroko
 
 ## 3. Mincovník
 
+![Náčrt mincovníka](./img/nacrt-mincovnik.png)
+
+*Náčrt – prvý návrh mincovníka: triediace otvory podľa veľkosti mince, 3 zásobníky so snímačmi na vstupe aj na výstupe*
+
 | | |
 |---|---|
 | ![3D model mincovníka](./img/mincovnik-3d-model.jpg) | ![Osadený mincovník so servami](./img/mincovnik-osadeny.jpg) |
