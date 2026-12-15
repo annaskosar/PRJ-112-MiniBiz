@@ -148,6 +148,18 @@ fm_reserved2: ""
 
 | Dátum | Kto | Čo | Výsledok |
 |---|---|---|---|
-| | | | |
+| 1. 11. – 15. 11. 2026 | A. Jurčišin | stavba automatu: kostra, zásobníky s pružinami, mincovník z 3D tlače, elektronika, program | funkčný prototyp MiniBiz (O1) |
+| 1. 11. – 15. 11. 2026 | A. Skosar | koncept MiniBiz: dve roly dieťaťa, náčrty, biznisové ciele G1–G4 | ciele v D1, náčrty v D2 a D4 |
+| 16. 11. – 22. 11. 2026 | A. Skosar | návrh predajného denníka a vzorca zisku | návrh denníka (O2) v D4 |
+| 16. 11. – 22. 11. 2026 | A. Jurčišin | skúšanie mincovníka a výdaja, oprava zasekávania a triedenia mincí | problémy a riešenia v D6 |
+| 23. 11. – 29. 11. 2026 | A. Skosar, A. Jurčišin | kusovník a odhad nákladov | náklady cca 116 € na kus (O3 čiastočne) |
+| 23. 11. – 29. 11. 2026 | A. Skosar | stakeholderi, požiadavky P1–P6, prípady použitia, SWOT, riziká | D1–D3 |
+| 30. 11. – 7. 12. 2026 | A. Jurčišin | testy automatu T1–T5 | T1–T4 fungujú, T5 neošetrené |
+| 30. 11. – 7. 12. 2026 | A. Skosar, A. Jurčišin | scenár pilotného testu s deťmi | scenár a predpokladané výsledky (O4) |
+| 8. 12. – 14. 12. 2026 | A. Skosar, A. Jurčišin | biznis model a stratégia: B2C rodiny, B2B školy | D1 Strategy, Q12 (O5) |
+| 8. 12. – 14. 12. 2026 | A. Jurčišin | fotodokumentácia a video automatu | SDLC 04 Implementation, Demo Links |
+| 14. 12. – 15. 12. 2026 | A. Skosar, A. Jurčišin | web v Docusauruse: 7Ds, SDLC, Q12, študentské stránky | repozitár PRJ-112-MiniBiz na GitHube |
+| 15. 12. 2026 | A. Skosar, A. Jurčišin | KNIFE článok „Ako naučiť deti hodnotu peňazí cez hru na obchod“ | Knowledge Contribution |
+| 15. 12. 2026 | A. Skosar | EA model 7Ds-MiniBiz podľa šablóny, export diagramov na web | EA model, diagramy v D1–D6 |
 
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)
