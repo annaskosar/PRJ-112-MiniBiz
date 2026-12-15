@@ -164,9 +164,7 @@ V práci sa venujem AI nástrojom a biznis analýze. Tento projekt mi ukázal ce
 ### 7. Čo by som odporučila na zlepšenie predmetu?
 
 - opraviť chyby v študentskej šablóne (sidebar 7Ds, odkazy na Dashboarde),
-- dokončiť stránku „Podmienky a pravidlá“, ktorá je zatiaľ len koncept,
-- pridať jeden vzorovo vyplnený projekt, aby bolo jasné, aká podrobnosť sa očakáva,
-- na začiatku semestra urobiť krátky workshop o Gite a Docusauruse.
+- dokončiť stránku „Podmienky a pravidlá“, ktorá je zatiaľ len koncept.
 
 ## Navigácia
 - [↩️ Späť](../index.md)
