@@ -136,55 +136,106 @@ fm_reserved2: ""
 # 📚 Knowledge Contribution
 
 ## 🔖 Názov a stručný popis
-- **Téma:** Ako naučiť deti hodnotu peňazí cez hru na obchod
-- **Prečo je dôležitá:** deti dnes vidia najmä platby kartou a mobilom – skutočné peniaze strácajú hmatateľnosť. Finančná gramotnosť sa najlepšie učí praxou.
+
+**Téma:** Ako naučiť deti hodnotu peňazí cez hru na obchod
+
+**Prečo je dôležitá:**
+Deti dnes vidia, ako rodičia platia kartou, mobilom alebo hodinkami. Peniaze sa pre ne stali neviditeľnými – nevidia, ako ubúdajú, ani odkiaľ sa berú. Pritom návyky v hospodárení s peniazmi sa formujú už v detstve. Finančná gramotnosť je na Slovensku povinnou súčasťou vzdelávania na základných aj stredných školách (Národný štandard finančnej gramotnosti, MŠVVaŠ SR), no v škole sa učí najmä teoreticky. Tento článok ukazuje, ako ju naučiť prakticky – hrou.
 
 ## 🎯 Čo rieši (účel, cieľ)
-Dieťa nechápe, koľko veci stoja a ako sa peniaze zarábajú. Cieľom je, aby si to vyskúšalo samo – ako zákazník aj ako predajca.
+
+Dieťa často nevie:
+
+- koľko veci naozaj stoja,
+- že peniaze sa musia najprv zarobiť, až potom minúť,
+- aký je rozdiel medzi **tržbou** (koľko som predal) a **ziskom** (koľko mi naozaj zostalo).
+
+**Cieľom** je, aby si dieťa tieto veci samo vyskúšalo – v bezpečnom prostredí, s malými sumami a s rodičom po boku. Raz ako zákazník, ktorý sa rozhoduje, za čo minie vreckové, inokedy ako predajca, ktorý musí nakúpiť tovar, určiť cenu a na konci zistiť, či zarobil.
 
 ## 🧩 Ako to rieši (princíp)
-Princíp **„hraj sa na skutočný obchod“** – skutočné mince, skutočný tovar, jednoduchá evidencia na papieri. Dieťa vystrieda dve roly:
-- **Nakupujúci** – míňa vreckové a rozhoduje sa, čo si kúpi.
-- **Malý podnikateľ** – nakúpi tovar, určí cenu, predáva a počíta zisk.
+
+Princíp **„hraj sa na skutočný obchod“** stojí na troch pilieroch:
+
+1. **Skutočné mince** – žiadne hracie peniaze ani body v aplikácii. Dieťa drží peniaze v ruke a vidí, ako ubúdajú.
+2. **Skutočný tovar** – sušienky, ovocie, drobné hračky. Keď sa minie, treba ho nakúpiť znova.
+3. **Evidencia na papieri** – dieťa si všetko zapisuje do predajného denníka a počíta samo. Učí sa tým viac, než keby počítal stroj.
+
+Dieťa pritom strieda **dve roly**:
+
+| Rola | Čo robí | Čo sa naučí |
+|---|---|---|
+| **Nakupujúci** | míňa vlastné vreckové, vyberá si tovar | rozhodovať sa, porovnávať ceny, plánovať výdavky |
+| **Malý podnikateľ** | nakúpi tovar, určí cenu, predáva, počíta zisk | že zisk nie je tržba, že cena musí pokryť náklady |
 
 ## 🧪 Ako to použiť (aplikácia)
-Doma (rodič + dieťa), v škole na hodinách finančnej gramotnosti alebo vo voľnočasovom centre. Stačí predajný automat **MiniBiz** alebo obyčajná krabica s tovarom a pokladničkou.
+
+- **Doma** – rodič a dieťa „otvoria obchod“ pre rodinu. Súrodenci, starí rodičia aj návšteva sú zákazníci.
+- **V škole** – na hodinách finančnej gramotnosti alebo matematiky. Trieda sa rozdelí na predajcov a zákazníkov, role sa vymenia.
+- **Vo voľnočasovom centre / družine** – ako dlhodobá aktivita, napr. týždenný „školský obchodík“.
+
+**Čo potrebujete:** predajný automat **MiniBiz** alebo jednoduchú krabicu s tovarom a pokladničkou, mince a vytlačený predajný denník.
 
 ## ⚡ Rýchly návod (Top)
-1. Dieťa dostane vreckové v minciach.
-2. S rodičom nakúpi tovar a zapíše nákupnú cenu.
-3. Rozhodne o predajnej cene (napr. 1 € / 0,50 €).
-4. Predáva rodine a kamarátom.
-5. Raz týždenne spočíta tržbu a zisk: **Zisk = Tržba − Náklady**.
+
+1. **Vreckové** – dieťa dostane vreckové v minciach (napr. 5 €).
+2. **Nákup tovaru** – spolu s rodičom nakúpi tovar a zapíše nákupnú cenu (napr. 10 sušienok za 3 € → 0,30 € za kus).
+3. **Cena** – dieťa rozhodne o predajnej cene (napr. 0,50 €). Rodič sa môže pýtať: *„Zarobíš? Kúpia si to za túto cenu?“*
+4. **Predaj** – dieťa predáva rodine a kamarátom.
+5. **Vyúčtovanie** – raz týždenne spočíta tržbu a zisk: **Zisk = Tržba − Náklady**.
 
 ## 📜 Detailný článok
 
-**Prečo skutočné peniaze** – dieťa ich drží v ruke a vidí, ako ubúdajú.
+### Prečo skutočné peniaze
 
-**Prečo dve roly** – zákazník sa učí míňať rozumne, predajca sa učí, že zisk nie je tržba.
+Keď dieťa platí kartou rodiča, peniaze „nemiznú“. Keď platí vlastnými mincami, vidí, že po nákupe mu ich zostalo menej. Táto skúsenosť je silnejšia ako akékoľvek vysvetľovanie.
 
-**Prečo spolu s rodičom** – podľa OECD PISA 2022 dosahujú žiaci, ktorí sa s rodičmi pravidelne rozprávajú o výdavkoch, lepšie výsledky vo finančnej gramotnosti (OECD, 2024). Práve to robí MiniBiz: dieťa a rodič spolu počítajú tržbu a zisk.
+### Prečo dve roly
 
-**Predajný denník**
+Väčšina detí pozná peniaze len z pohľadu zákazníka. Rola predajcu im ukáže druhú stranu: tovar niečo stojí, cena musí pokryť náklady a nie všetko sa predá. Dieťa tak pochopí, prečo veci v obchode stoja toľko, koľko stoja.
+
+### Prečo spolu s rodičom
+
+Podľa OECD PISA 2022 dosahujú žiaci, ktorí sa s rodičmi pravidelne rozprávajú o výdavkoch, lepšie výsledky vo finančnej gramotnosti (OECD, 2024). Rovnaká štúdia ukázala, že iba dvaja z troch žiakov sa v škole stretli s pojmami ako rozpočet či úver. Práve tu pomáha hra doma – dieťa a rodič spolu počítajú tržbu a zisk a prirodzene sa o peniazoch rozprávajú.
+
+### Predajný denník
+
+Denník je jednoduchá tabuľka, do ktorej dieťa zapisuje všetky nákupy a predaje:
 
 | Dátum | Tovar | Nákupná cena | Predajná cena | Kusy | Tržba | Zisk |
 |---|---|---|---|---|---|---|
 | 2. 12. | sušienka | 0,30 € | 0,50 € | 4 | 2,00 € | 0,80 € |
 
-**V praxi** – takto to funguje na našom automate MiniBiz: [fotky a video](../../projects/sdlc/06-Deployment/demo-links.md), [návod](../../projects/sdlc/08-Documentation/user-guide.md).
+**Ako sa počíta:** tržba = 4 × 0,50 € = 2,00 €; náklady = 4 × 0,30 € = 1,20 €; **zisk = 2,00 € − 1,20 € = 0,80 €**.
+
+Dieťa tak na vlastnom príklade vidí, že z dvoch eur mu „patrí“ len 80 centov.
+
+### Ako to funguje na automate MiniBiz
+
+Náš automat MiniBiz má 4 pozície na tovar – pozície 1–2 za 1 €, pozície 3–4 za 0,50 €. Dieťa ako podnikateľ rozhoduje, ktorý tovar dá na drahšie a ktorý na lacnejšie miesto, a tým vlastne určuje cenu. Automat prijíma mince 0,50 €, 1 € a 2 € a vydá výdavok. Ako to vyzerá v praxi: [fotky a video](../../projects/sdlc/06-Deployment/demo-links.md), [návod](../../projects/sdlc/08-Documentation/user-guide.md).
 
 ## 💡 Tipy a poznámky
-- Pri mladších deťoch používať len 2 ceny.
-- Nechať dieťa urobiť chybu – neziskový tovar je najlepšia lekcia.
-- Zisk oslavovať, ale aj sporiť.
+
+- **Mladšie deti (6–8 rokov):** len 2 ceny, okrúhle sumy.
+- **Staršie deti (9–12 rokov):** nech samy navrhnú cenu a porovnajú, ktorý tovar zarába najviac.
+- **Nechať dieťa urobiť chybu:** keď nastaví cenu pod nákupnú a prerobí, je to najlepšia lekcia.
+- **Zisk oslavovať, ale aj sporiť:** časť zisku do pokladničky na väčší cieľ.
+- **Pravidelnosť:** vyúčtovanie raz týždenne, vždy v rovnaký deň.
 
 ## ✅ Hodnota / Zhrnutie
-Dieťa sa hrou naučí hodnotu peňazí, plánovanie výdavkov a základy podnikania – rozdiel medzi tržbou a ziskom.
+
+Hra na skutočný obchod naučí dieťa:
+
+- **hodnotu peňazí** – peniaze sa míňajú a treba ich zarobiť,
+- **plánovanie výdavkov** – čo si kúpim a čo si nechám,
+- **základy podnikania** – náklady, cena, tržba a zisk.
+
+Všetko hravo, s malými sumami a spolu s rodičom. MiniBiz je jedným zo spôsobov, ako to dieťaťu priniesť do každodenného života.
 
 ## 🗂️ Taxonómia KNIFE
+
 - **Kategória:** Startup, Vzdelávanie
 - **Typ:** návod
-- **Tagy:** finančná gramotnosť, deti, podnikanie, MiniBiz, predajný denník
+- **Tagy:** finančná gramotnosť, deti, podnikanie, MiniBiz, predajný denník, zisk
 
 ## 🌍 Referencie
 1. [MŠVVaŠ SR – Finančná gramotnosť](https://www.minedu.sk/financna-gramotnost/) – Národný štandard finančnej gramotnosti
