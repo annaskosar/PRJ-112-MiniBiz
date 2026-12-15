@@ -138,7 +138,7 @@ fm_reserved2: ""
 | Čo | Odkaz |
 |---|---|
 | GitHub repozitár | [github.com/annaskosar/PRJ-112-MiniBiz](https://github.com/annaskosar/PRJ-112-MiniBiz) |
-| Pitch prezentácia | ✏️ doplníme |
+| Pitch prezentácia | [Pitch Presentation](../../../students/pitch-presentation/index.md) |
 | Video | ▶️ nižšie |
 
 ## Video

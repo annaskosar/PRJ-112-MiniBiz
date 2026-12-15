@@ -139,10 +139,10 @@ Stav biznisových míľnikov.
 
 | Míľnik | Stav |
 |---|---|
-| Funkčný prototyp | ✅ existuje |
-| Predajný denník | ✏️ doplniť |
-| Cenová kalkulácia | ✏️ doplniť |
-| Pilotný test s deťmi | ✏️ doplniť |
-| Biznis model | ✏️ doplniť |
+| Funkčný prototyp | ✅ hotový |
+| Predajný denník | ✅ návrh denníka so vzorcom zisku |
+| Cenová kalkulácia | ⚠️ čiastočne – náklady cca 116 € na kus, predajná cena sa ešte určí |
+| Pilotný test s deťmi | 🔮 scenár a predpokladané výsledky |
+| Biznis model | ✅ B2C rodiny, B2B školy |
 
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)
