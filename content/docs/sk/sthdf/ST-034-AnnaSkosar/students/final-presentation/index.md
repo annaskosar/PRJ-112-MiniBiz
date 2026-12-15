@@ -135,7 +135,7 @@ fm_reserved2: ""
 
 # 🎬 Final Presentation
 
-📥 **[Stiahnuť prezentáciu (PowerPoint)](./MiniBiz-Final.pptx)** – 12 snímok, cca 11,5 minúty
+📥 **[Stiahnuť prezentáciu (PowerPoint)](./MiniBiz-Final.pptx)** – 13 snímok, cca 11:45 minúty
 
 ## 🔖 Stav projektu
 
