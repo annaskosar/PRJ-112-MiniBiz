@@ -23,7 +23,7 @@ guid: "81d4923a-4558-4e64-868a-2844349ce994"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "reflexia"
+title: "Reflexia"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -32,11 +32,11 @@ description: "{{DESCRIPTION}}"
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Anna Skosar"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Anna Skosar"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -83,7 +83,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Anna Skosar"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +95,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Anna Skosar"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -116,7 +116,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Anna Skosar"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -135,13 +135,38 @@ fm_reserved2: ""
 
 # 🪞 Reflexia a spätná väzba
 
-1. Čo bolo pre teba v tomto predmete/úlohe najľahšie?
-2. Čo bolo najťažšie a prečo?
-3. Čo nové si sa naučil?
-4. Ako by si postupoval inak, keby si mal začať odznova?
-5. Ako to súvisí s tvojím projektom alebo budúcou praxou?
-6. Akú jednu vetu by si chcel, aby si z tohto zapamätali tvoji spolužiaci?
-7. Čo by si odporučil na zlepšenie predmetu?
+### 1. Čo bolo pre mňa v tomto predmete najľahšie?
+
+Najľahšie bolo vymyslieť biznisovú stránku projektu – komu MiniBiz pomôže, akú hodnotu prináša a ako sa dá predávať rodinám a školám. Biznis analýze sa venujem aj v praxi, takže ciele, stakeholderi, SWOT a riziká mi išli prirodzene.
+
+### 2. Čo bolo najťažšie a prečo?
+
+Najťažší bol technický začiatok – nastaviť Git, GitHub, Docusaurus a KNIFE šablónu. Narazila som na viacero chýb v šablóne (napr. nefunkčný sidebar 7Ds, odkazy na neexistujúce stránky) a kým som pochopila, kde je chyba, trvalo to. Náročné bolo aj prepojiť nástroje, ktoré bežia na rôznych miestach – napríklad Enterprise Architect vo virtuálke.
+
+### 3. Čo nové som sa naučila?
+
+- písať dokumentáciu v Markdowne a publikovať ju cez Docusaurus,
+- štruktúrovať projekt podľa 7Ds, SDLC a Q12,
+- pozerať sa na produkt systémovo – ako spolu súvisia ciele, rozhodnutia, riziká a testy.
+
+### 4. Ako by som postupovala inak, keby som začínala odznova?
+
+Začala by som biznis konceptom a rozhovormi s rodičmi a školami ešte pred stavbou automatu. Pilotný test s deťmi by som naplánovala skôr, nie až na koniec. Repozitár a spoluprácu s kolegom by som nastavila hneď v prvý týždeň.
+
+### 5. Ako to súvisí s mojím projektom alebo budúcou praxou?
+
+V práci sa venujem AI nástrojom a biznis analýze. Tento projekt mi ukázal celý životný cyklus produktu – od nápadu po dokumentáciu a testy –, čo je presne to, čo biznis analytik potrebuje vidieť. Pri práci som využívala aj AI asistenta, ktorý mi pomáhal s nastavením nástrojov a s návrhmi textov – vyskúšala som si, ako ho rozumne používať a kontrolovať jeho výstupy.
+
+### 6. Akú jednu vetu by som chcela, aby si zapamätali moji spolužiaci?
+
+> „Technika je len nástroj – hodnotu produktu tvorí to, komu a prečo pomáha.“
+
+### 7. Čo by som odporučila na zlepšenie predmetu?
+
+- opraviť chyby v študentskej šablóne (sidebar 7Ds, odkazy na Dashboarde),
+- dokončiť stránku „Podmienky a pravidlá“, ktorá je zatiaľ len koncept,
+- pridať jeden vzorovo vyplnený projekt, aby bolo jasné, aká podrobnosť sa očakáva,
+- na začiatku semestra urobiť krátky workshop o Gite a Docusauruse.
 
 ## Navigácia
 - [↩️ Späť](../index.md)
