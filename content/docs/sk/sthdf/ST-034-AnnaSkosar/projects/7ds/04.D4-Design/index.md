@@ -145,16 +145,13 @@ fm_reserved2: ""
 
 ## 2. Podnikateľský cyklus dieťaťa
 
-```mermaid
-flowchart LR
-    A["Nakúpim tovar"] --> B["Rozhodnem o cene<br/>1 € / 0,50 €"]
-    B --> C["Doplním automat"]
-    C --> D["Predávam"]
-    D --> E["Vyberiem tržbu"]
-    E --> F["Zapíšem do denníka"]
-    F --> G["Spočítam zisk"]
-    G --> A
-```
+![Podnikateľský cyklus dieťaťa](./img/ea-podnikatelsky-cyklus.png)
+
+*Diagram z modelu v Enterprise Architect – Podnikateľský cyklus dieťaťa*
+
+![Dve roly dieťaťa](./img/koncept-dve-roly.jpg)
+
+*Náčrt – dve roly dieťaťa pri automate MiniBiz*
 
 ## 3. Návrh predajného denníka
 
@@ -166,29 +163,19 @@ flowchart LR
 
 ## 4. Ako funguje nákup
 
-```mermaid
-flowchart TD
-    S(["Štart"]) --> V["Výber tovaru tlačidlom 1–4"]
-    V --> M["Vhodenie mince"]
-    M --> K{"Kredit ≥ cena?"}
-    K -- nie --> M
-    K -- áno --> R["Vydanie výdavku"]
-    R --> T["Výdaj tovaru"]
-    T --> E(["Koniec"])
-```
+![Ako funguje nákup](./img/ea-nakup.png)
+
+*Diagram z modelu v Enterprise Architect – Ako funguje nákup*
+
+![Nákup tovaru 3 zaplatený 2 €](./img/ea-sekvencia-nakupu.png)
+
+*Diagram z modelu v Enterprise Architect – Nákup tovaru 3 (0,50 €) zaplatený 2 €*
 
 ## 5. Technická stavba
 
-```mermaid
-flowchart LR
-    TL["Tlačidlá 1×4"] --> AR["Arduino Mega 2560"]
-    MI["Mincovník + IR snímače"] --> AR
-    AR --> LCD["Displej LCD 20×4"]
-    AR --> VT["Výdaj tovaru<br/>4× servo MG995"]
-    AR --> VM["Výdaj mincí<br/>3× servo SG90"]
-    VT --> ST["IR snímače výdaja"] --> AR
-    NA["Adaptér 12 V + menič 5 V"] -.-> AR
-```
+![Technická stavba](./img/ea-technicka-stavba.png)
+
+*Diagram z modelu v Enterprise Architect – Technická stavba*
 
 | Časť | Riešenie |
 |---|---|

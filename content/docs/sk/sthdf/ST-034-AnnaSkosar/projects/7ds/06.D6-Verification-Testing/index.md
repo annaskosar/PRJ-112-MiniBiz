@@ -147,6 +147,10 @@ fm_reserved2: ""
 | T6 | 20 nákupov za sebou | aspoň 18 bez zaseknutia | P1 | 🔮 18 z 20 (1× nezapočítaná minca, 1× zaseknutý tovar) |
 | T7 | Kontrola bezpečnosti – hrany, káble, prístup k elektronike | nič nie je v dosahu dieťaťa | P5 | 🔮 elektronika mimo dosahu; treba zabrúsiť hrany a zaistiť zadnú stenu zámkom |
 
+![Testy a požiadavky](./img/ea-testy.png)
+
+*Diagram z modelu v Enterprise Architect – Testy a požiadavky, ktoré overujú*
+
 ## 2. Problémy nájdené pri skúšaní a ich riešenie
 
 | Problém | Riešenie |

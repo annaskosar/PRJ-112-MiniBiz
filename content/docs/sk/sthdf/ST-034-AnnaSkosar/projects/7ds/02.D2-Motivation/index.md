@@ -144,6 +144,10 @@ fm_reserved2: ""
 | **Riešenie** | **MiniBiz** – fyzický automat, pri ktorom si dieťa vyskúša nakupovanie aj vlastný malý biznis so skutočnými mincami a tovarom. |
 | **Prečo práve my** | Postavili sme vlastný funkčný prototyp MiniBiz, takže vieme, koľko stojí a ako funguje. |
 
+![Problém](../04.D4-Design/img/koncept-problem.jpg)
+
+*Náčrt – dieťa nevie, ako s peniazmi hospodáriť*
+
 ## Dopady
 
 | Pre koho | Dopad |

@@ -139,6 +139,10 @@ fm_reserved2: ""
 
 Deti dnes vidia, ako rodičia platia kartou, mobilom alebo hodinkami. Peniaze sa pre ne stali neviditeľnými – nevidia, ako ubúdajú, ani odkiaľ sa berú. Nevedia, koľko veci stoja, a nechápu rozdiel medzi tržbou a ziskom. Finančná gramotnosť je na Slovensku povinná, no v škole sa učí najmä teoreticky.
 
+![Problém](../../projects/7ds/04.D4-Design/img/koncept-problem.jpg)
+
+*Dieťa nevie, ako s peniazmi hospodáriť*
+
 > *Čo povedať:* „Kto z vás vie, koľko stojí rožok? A vie to aj vaše 8-ročné dieťa, keď všetko platíte mobilom?“
 
 ## 2. Riešenie
@@ -149,6 +153,10 @@ Deti dnes vidia, ako rodičia platia kartou, mobilom alebo hodinkami. Peniaze sa
 - **režim Malý podnikateľ** – nakúpi tovar, určí cenu (pozícia za 1 € alebo 0,50 €), predáva a do predajného denníka zapíše tržbu a zisk.
 
 Automat prijíma mince 0,50 €, 1 € a 2 € a vydá výdavok. K nemu patrí predajný denník a návod.
+
+![Riešenie](../../projects/7ds/04.D4-Design/img/koncept-dve-roly.jpg)
+
+*Dve roly dieťaťa pri automate MiniBiz*
 
 > *Demo:* krátke [video automatu v prevádzke](../../projects/sdlc/06-Deployment/demo-links.md) (1:25).
 

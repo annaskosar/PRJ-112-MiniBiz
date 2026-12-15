@@ -137,27 +137,9 @@ fm_reserved2: ""
 
 ## Prípady použitia – dve roly dieťaťa
 
-```mermaid
-flowchart LR
-    N["🧒 Nakupujúci"]
-    P["🧑‍💼 Malý podnikateľ"]
-    subgraph MB["MiniBiz"]
-        U1(["Vybrať tovar"])
-        U2(["Vhodiť mince"])
-        U3(["Prevziať tovar a výdavok"])
-        U4(["Nakúpiť a doplniť tovar"])
-        U5(["Rozhodnúť o cene – pozícia 1 € / 0,50 €"])
-        U6(["Vybrať tržbu"])
-        U7(["Zapísať do denníka a spočítať zisk"])
-    end
-    N --- U1
-    N --- U2
-    N --- U3
-    P --- U4
-    P --- U5
-    P --- U6
-    P --- U7
-```
+![Prípady použitia](./img/ea-use-case.png)
+
+*Diagram z modelu v Enterprise Architect – Prípady použitia*
 
 | Rola | Čo robí s MiniBiz |
 |---|---|
@@ -174,6 +156,18 @@ flowchart LR
 | P4 | Ku každému automatu patrí predajný denník | biznisová |
 | P5 | Žiadne ostré hrany, malé diely ani odkrytá elektronika | bezpečnosť |
 | P6 | Náklady najviac 120 € na kus | biznisová |
+
+![Od problému k požiadavke](./img/ea-poziadavky.png)
+
+*Diagram z modelu v Enterprise Architect – Od problému k požiadavke*
+
+## Doménový model
+
+Hlavné pojmy produktu MiniBiz a vzťahy medzi nimi.
+
+![Doménový model](./img/ea-domenovy-model.png)
+
+*Diagram z modelu v Enterprise Architect – Doménový model*
 
 ## Analýza trhu a konkurencie
 

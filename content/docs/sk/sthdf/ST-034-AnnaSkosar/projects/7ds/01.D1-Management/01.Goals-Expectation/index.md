@@ -137,26 +137,9 @@ fm_reserved2: ""
 
 Biznisové ciele produktu **MiniBiz** (Goal) a výstupy, ktoré ich napĺňajú (Objective).
 
-```mermaid
-flowchart LR
-  G1["«Goal»<br/>Naučiť deti hospodáriť s peniazmi"]
-  G2["«Goal»<br/>Prvá skúsenosť s podnikaním"]
-  G3["«Goal»<br/>Cenovo dostupný produkt pre rodiny a školy"]
-  G4["«Goal»<br/>Bezpečný a odolný produkt pre deti"]
-  O1["📄 «Objective»<br/>Funkčný prototyp MiniBiz"]
-  O2["📄 «Objective»<br/>Predajný denník"]
-  O3["📄 «Objective»<br/>Cenová kalkulácia"]
-  O4["📄 «Objective»<br/>Pilotný test s deťmi"]
-  O5["📄 «Objective»<br/>Biznis model"]
-  O1 -.->|"«realize»"| G1
-  O1 -.->|"«realize»"| G2
-  O2 -.->|"«realize»"| G2
-  O3 -.->|"«realize»"| G3
-  O4 -.->|"«realize»"| G1
-  O4 -.->|"«realize»"| G2
-  O4 -.->|"«realize»"| G4
-  O5 -.->|"«realize»"| G3
-```
+![Ciele a výstupy](./img/ea-ciele.png)
+
+*Diagram z modelu v Enterprise Architect – Ciele a výstupy*
 
 ## Ciele
 

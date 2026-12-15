@@ -135,16 +135,9 @@ fm_reserved2: ""
 
 # Architecture Diagram
 
-```mermaid
-flowchart LR
-    TL["Tlačidlá 1×4"] --> AR["Arduino Mega 2560"]
-    MI["Mincovník + IR snímače"] --> AR
-    AR --> LCD["Displej LCD 20×4"]
-    AR --> VT["Výdaj tovaru<br/>4× servo MG995"]
-    AR --> VM["Výdaj mincí<br/>3× servo SG90"]
-    VT --> ST["IR snímače výdaja"] --> AR
-    NA["Adaptér 12 V + menič 5 V"] -.-> AR
-```
+![Technická stavba](./img/ea-technicka-stavba.png)
+
+*Diagram z modelu v Enterprise Architect – Technická stavba*
 
 Arduino číta tlačidlá a snímače mincí, počíta kredit a ovláda servá na výdaj mincí a tovaru. Displej zobrazuje cenu a kredit. Napájanie je z adaptéra 12 V, periférie idú cez menič na 5 V.
 

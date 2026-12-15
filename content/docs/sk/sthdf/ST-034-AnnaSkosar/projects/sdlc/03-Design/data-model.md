@@ -137,26 +137,9 @@ fm_reserved2: ""
 
 ## Predajný denník
 
-```mermaid
-erDiagram
-    TOVAR ||--o{ NAKUP : "nakupuje sa"
-    TOVAR ||--o{ PREDAJ : "predáva sa"
-    TOVAR {
-        string nazov
-        int pozicia
-        decimal predajna_cena
-    }
-    NAKUP {
-        date datum
-        int kusy
-        decimal nakupna_cena
-    }
-    PREDAJ {
-        date datum
-        int kusy
-        decimal trzba
-    }
-```
+![Doménový model](./img/ea-domenovy-model.png)
+
+*Diagram z modelu v Enterprise Architect – Doménový model*
 
 **Zisk = Tržba − (Nákupná cena × Predané kusy)**
 

@@ -135,25 +135,9 @@ fm_reserved2: ""
 
 # Stakeholder Analysis
 
-```mermaid
-flowchart LR
-    D["Dieťa (6–12 r.)"]
-    R["Rodič"]
-    S["Škola / učiteľ"]
-    C["Voľnočasové centrum"]
-    M(["MiniBiz"])
-    T["Tím MiniBiz"]
-    DS["Dodávatelia súčiastok"]
+![Stakeholderi](./img/ea-stakeholderi.png)
 
-    DS -- súčiastky --> T
-    T -- produkt --> M
-    R -- peniaze --> T
-    S -- peniaze --> T
-    C -- peniaze --> T
-    M -- hra a učenie --> D
-    D -- spätná väzba --> T
-    R -- vreckové --> D
-```
+*Diagram z modelu v Enterprise Architect – Stakeholderi*
 
 | Stakeholder | Rola | Čo od MiniBiz očakáva | Vplyv | Záujem |
 |---|---|---|---|---|

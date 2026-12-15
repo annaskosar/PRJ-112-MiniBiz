@@ -137,14 +137,9 @@ fm_reserved2: ""
 
 ## 1. Postup stavby automatu
 
-```mermaid
-flowchart LR
-    A["Kostra"] --> B["Zásobníky<br/>s pružinami"]
-    B --> C["Mincovník"]
-    C --> D["Elektronika<br/>a napájanie"]
-    D --> E["Program"]
-    E --> F["Skúšobný nákup"]
-```
+![Postup stavby automatu](./img/ea-postup-stavby.png)
+
+*Diagram z modelu v Enterprise Architect – Postup stavby automatu*
 
 | Krok | Ako sme to spravili |
 |---|---|

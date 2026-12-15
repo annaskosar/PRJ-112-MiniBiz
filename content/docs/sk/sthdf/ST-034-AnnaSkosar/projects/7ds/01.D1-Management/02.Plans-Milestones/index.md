@@ -137,13 +137,9 @@ fm_reserved2: ""
 
 Biznisové míľniky produktu **MiniBiz**.
 
-```mermaid
-flowchart LR
-  M1("Funkčný prototyp MiniBiz") --> M2("Predajný denník pre dieťa")
-  M2 --> M3("Cenová kalkulácia jedného kusu")
-  M3 --> M4("Pilotný test s deťmi")
-  M4 --> M5("Biznis model")
-```
+![Míľniky](./img/ea-milniky.png)
+
+*Diagram z modelu v Enterprise Architect – Míľniky*
 
 | # | Míľnik | Výstup | Termín |
 |---|---|---|---|
